@@ -7944,5 +7944,117 @@
    "DEFT": "Nimble-fingered"
   },
   "addedDate": "2026-11-28"
+ },
+ {
+  "id": "puzzler-11-31",
+  "title": "Top Row",
+  "author": "Puzzler",
+  "date": "2026-12-11",
+  "grid": [
+   "AID##CPA###",
+   "SCOT#OUCH##",
+   "PEERTOPEER#",
+   "#TRUE#ADIOS",
+   "###MAY##DOT",
+   "TOPPRIORITY",
+   "ODE##NBA###",
+   "MOTIF#IDLE#",
+   "#REPERTOIRE",
+   "##ROTE#NAGS",
+   "###DAM##ROC"
+  ],
+  "phrases": [
+   "PEERTOPEER",
+   "TOPPRIORITY"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "medium",
+   "themeType": "letter pattern (each theme answer can be typed using only one row of the keyboard, as the title hints)",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Three symmetric theme entries (10/11/10) restricted to one keyboard row, with a keyboard-key nod in the fill. Medium, mixed clues with three '?' clues. 42 words. Checked against shipped, queued, held and parked inventory and the current stoplist."
+  },
+  "clues": {
+   "AID": "Foreign ___ (diplomatic assistance)",
+   "CPA": "Tax pro, briefly",
+   "SCOT": "Edinburgh native",
+   "OUCH": "Cry after a stubbed toe",
+   "PEERTOPEER": "Like file sharing without a central server",
+   "TRUE": "Like a straight arrow?",
+   "ADIOS": "\"See ya,\" in Seville",
+   "MAY": "Month with Mother's Day",
+   "DOT": "Lowercase i's topper",
+   "TOPPRIORITY": "Job one",
+   "ODE": "Lyric tribute",
+   "NBA": "Org. with lots of assists?",
+   "MOTIF": "Recurring design element",
+   "IDLE": "Running in neutral",
+   "REPERTOIRE": "Songs a band can play on request",
+   "ROTE": "Memorization by repetition",
+   "NAGS": "Pesters",
+   "DAM": "Beaver's construction",
+   "ROC": "Huge bird in Sinbad's tales",
+   "ASP": "Viper of the Nile",
+   "TOM": "Male turkey",
+   "ICET": "Rapper who plays Fin on \"Law & Order: SVU\"",
+   "ODOR": "Whiff",
+   "DOER": "Go-getter",
+   "PETER": "Pan who never grew up",
+   "TRUMP": "Outrank, at the bridge table",
+   "IPOD": "Apple music player",
+   "TEAR": "Something shed at a wedding",
+   "FETA": "Greek salad cheese",
+   "COO": "Pigeon's sound",
+   "YIN": "Feminine principle in Chinese philosophy",
+   "REM": "Band behind \"Losing My Religion\"",
+   "PUPA": "Cocoon stage",
+   "OBIT": "Newspaper life story",
+   "ACED": "Nailed, as a test",
+   "RADON": "Radioactive gas found in some basements",
+   "HEIDI": "Alpine heroine of a children's classic",
+   "LIAR": "One whose nose might grow, in a fairy tale?",
+   "ROOT": "Cheer (for)",
+   "ERGO": "Word in Descartes' \"I think, therefore I am,\" in Latin",
+   "STY": "Pig's pen",
+   "ESC": "Key at a keyboard's upper left"
+  },
+  "addedDate": "2026-11-29"
+ },
+ {
+  "id": "puzzler-mini-36",
+  "title": "Raisin the Bar",
+  "author": "Puzzler",
+  "date": "2026-11-26",
+  "grid": [
+   "#GLAD",
+   "GRATE",
+   "RAYON",
+   "OPENS",
+   "WERE#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Classic single blocks in the top-left and bottom-right corners. Medium, with a mix of plain and playful clues; the title is a pun. No names, abbreviations or crosswordese. Checked against shipped, queued and held inventory and the current stoplist."
+  },
+  "clues": {
+   "GLAD": "Pleased as punch",
+   "GRATE": "Shred, as Parmesan",
+   "RAYON": "Silky synthetic fabric",
+   "OPENS": "Cracks, as a jar",
+   "WERE": "\"If I ___ a rich man ...\"",
+   "GROW": "Shoot up",
+   "GRAPE": "Raisin, once",
+   "LAYER": "Cake tier",
+   "ATONE": "Make up for a wrong",
+   "DENS": "Foxes' hideouts"
+  },
+  "addedDate": "2026-11-29"
  }
 ]
