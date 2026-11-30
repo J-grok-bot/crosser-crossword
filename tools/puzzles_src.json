@@ -8056,5 +8056,635 @@
    "DENS": "Foxes' hideouts"
   },
   "addedDate": "2026-11-29"
+ },
+ {
+  "id": "puzzler-mini-47",
+  "title": "Pop Star",
+  "author": "Puzzler",
+  "date": "2026-12-08",
+  "grid": [
+   "#SLOW",
+   "#COLA",
+   "CADDY",
+   "URGE#",
+   "TEEN#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "pop culture",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Medium themeless with pop-culture-leaning clues (two '?'). Vertical two-square blocks top-left and bottom-right. No names, abbreviations or crosswordese in the grid. Checked against shipped, queued, held and parked inventory and the current stoplist."
+  },
+  "clues": {
+   "SLOW": "\"___ Hands\" (Niall Horan hit)",
+   "COLA": "Pop star?",
+   "CADDY": "Tea tin, or a golfer's helper",
+   "URGE": "Itch that's not on your skin?",
+   "TEEN": "\"___ Wolf\" (MTV series)",
+   "CUT": "Director's ___",
+   "SCARE": "Jump ___ (horror-movie staple)",
+   "LODGE": "Water Buffaloes' meeting place on \"The Flintstones\"",
+   "OLDEN": "Like days of yore",
+   "WAY": "\"This is the ___\" (Mandalorian creed)"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-48",
+  "title": "Lights Out",
+  "author": "Puzzler",
+  "date": "2026-12-09",
+  "grid": [
+   "DEMOS",
+   "EXALT",
+   "ETUDE",
+   "MOVIE",
+   "SLEEP"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "hard",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Fully open 5x5 with no black squares (a new shape for the mini run): five across and five down, all 5 letters. Hard, mixed clues with two '?' clues. No crosswordese beyond one music term; zero repeats of 4+ letter words against shipped, queued and held inventory."
+  },
+  "clues": {
+   "DEMOS": "Rough recordings sent to labels",
+   "EXALT": "Raise to the heights",
+   "ETUDE": "Chopin piece written for practice",
+   "MOVIE": "Feature presentation",
+   "SLEEP": "Where an idle laptop goes?",
+   "DEEMS": "Judges to be",
+   "EXTOL": "Sing the praises of",
+   "MAUVE": "Pale purple shade",
+   "OLDIE": "Throwback station staple",
+   "STEEP": "Like a black-diamond run, or a pricey bill?"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-49",
+  "title": "Breakfast Run",
+  "author": "Puzzler",
+  "date": "2026-12-10",
+  "grid": [
+   "##ROD",
+   "#JADE",
+   "BACON",
+   "OVER#",
+   "WAR##"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "straight",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Staircase shape with three-block corners top-left and bottom-right (new for the mini run): entries run 3/4/5/4/3 both ways. Easy, mostly straight clues with two '?' clues. Zero repeats of 4+ letter words against shipped, queued and held inventory."
+  },
+  "clues": {
+   "ROD": "Curtain holder",
+   "JADE": "Green stone carved into Chinese figurines",
+   "BACON": "It sizzles next to the eggs",
+   "OVER": "Done with",
+   "WAR": "Card game requiring zero strategy?",
+   "BOW": "Gift-box topper",
+   "JAVA": "Cup of joe, slangily",
+   "RACER": "Indy 500 driver",
+   "ODOR": "Locker-room whiff",
+   "DEN": "Lion's home, or a TV room?"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-50",
+  "title": "Big Apple",
+  "author": "Puzzler",
+  "date": "2026-12-11",
+  "grid": [
+   "LOO##",
+   "APPLE",
+   "MARIA",
+   "PLANS",
+   "##HEY"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "trivia",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Horizontal two-square blocks top-right and bottom-left (a mirror of earlier mini shapes). Medium, trivia-leaning clues with two '?' clues. Well-known names only."
+  },
+  "clues": {
+   "LOO": "London restroom",
+   "APPLE": "Tech company whose first logo showed Isaac Newton under a tree",
+   "MARIA": "Von Trapp governess in \"The Sound of Music\"",
+   "PLANS": "Blueprints",
+   "HEY": "\"___ Jude\" (1968 Beatles hit)",
+   "LAMP": "Genie's home in \"Aladdin\"",
+   "OPAL": "Gem mined mostly in Australia that flashes with color",
+   "OPRAH": "Host who gave her entire studio audience new cars in 2004",
+   "LINE": "What a Brit would call a queue?",
+   "EASY": "Like a Monday crossword, supposedly?"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-51",
+  "title": "Winter Mix",
+  "author": "Puzzler",
+  "date": "2026-12-12",
+  "grid": [
+   "SLUSH",
+   "WASTE",
+   "ETHER",
+   "AHEAD",
+   "TERMS"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "wordplay-heavy",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Fully open 5x5 (no black squares), all ten answers five letters. Medium, wordplay-leaning clues with two '?' clues. One 4+ letter repeat against existing inventory."
+  },
+  "clues": {
+   "SLUSH": "Gray mess at the curb after a snowfall",
+   "WASTE": "What haste makes, proverbially",
+   "ETHER": "Old-time anesthetic",
+   "AHEAD": "Leading on the scoreboard",
+   "TERMS": "Semesters, or what you agree to by clicking?",
+   "SWEAT": "Fret about, as the small stuff",
+   "LATHE": "Woodshop spinner",
+   "USHER": "Seater at a wedding?",
+   "STEAM": "Power for an old locomotive",
+   "HERDS": "Cattle drives move them"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-52",
+  "title": "Iron Will",
+  "author": "Puzzler",
+  "date": "2026-12-13",
+  "grid": [
+   "AFT##",
+   "IRON#",
+   "MOTIF",
+   "#MANE",
+   "##LED"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "hard",
+   "themeType": "themeless",
+   "clueStyle": "misdirection",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Staircase with three-block corners top-right and bottom-left (mirror of mini-49): entries run 3/4/5/4/3. Hard, misdirection clues with two '?' clues. Zero repeats of 4+ letter words against existing inventory."
+  },
+  "clues": {
+   "AFT": "Where the poop deck is",
+   "IRON": "Club that might get pressed?",
+   "MOTIF": "Recurring theme in a symphony",
+   "MANE": "Locks a lion keeps?",
+   "LED": "Energy-saving bulb, for short",
+   "AIM": "What a dart thrower takes",
+   "FROM": "Gift-tag word",
+   "TOTAL": "Bottom line on a receipt",
+   "NINE": "Innings in a regulation game",
+   "FED": "G-man, informally"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-53",
+  "title": "Take a Bow",
+  "author": "Puzzler",
+  "date": "2026-12-14",
+  "grid": [
+   "#CHOP",
+   "BRAVO",
+   "RAVEN",
+   "EVERY",
+   "WENT#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Single black squares top-left and bottom-right. Easy, mixed clues with two '?' clues. One 4+ letter repeat against existing inventory."
+  },
+  "clues": {
+   "CHOP": "Dice, as onions",
+   "BRAVO": "Shout from the opera crowd",
+   "RAVEN": "Poe bird that says \"Nevermore\"",
+   "EVERY": "Each and all",
+   "WENT": "Took a turn?",
+   "BREW": "Pint at the pub",
+   "CRAVE": "Really want",
+   "HAVEN": "Safe harbor",
+   "OVERT": "Out in the open",
+   "PONY": "Dream birthday gift for a horse-crazy kid?"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-54",
+  "title": "Bar Hop",
+  "author": "Puzzler",
+  "date": "2026-12-15",
+  "grid": [
+   "#BAR#",
+   "ALLEY",
+   "NOISE",
+   "TOKEN",
+   "#MET#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "straight",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Single black squares in all four corners. Easy, mostly straight clues with two '?' clues. One 4+ letter repeat against existing inventory."
+  },
+  "clues": {
+   "BAR": "Spot to raise a glass, or a chocolate unit?",
+   "ALLEY": "Bowling lane",
+   "NOISE": "Racket",
+   "TOKEN": "Arcade coin",
+   "MET": "Fulfilled, as a deadline",
+   "ANT": "Colony worker",
+   "BLOOM": "Open up, as a rose",
+   "ALIKE": "Similar",
+   "RESET": "Restore to factory settings",
+   "YEN": "Craving, or Tokyo cash?"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-55",
+  "title": "Small Talk",
+  "author": "Puzzler",
+  "date": "2026-12-16",
+  "grid": [
+   "CHAT#",
+   "AUDIT",
+   "PRIMO",
+   "SLEET",
+   "#SURE"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Single-block corners top-right and bottom-left. Medium, mixed clues with one double-duty clue. Checked against inventory and the current stoplist."
+  },
+  "clues": {
+   "CHAT": "Shoot the breeze",
+   "AUDIT": "Review nobody wants from the IRS",
+   "PRIMO": "Top-notch, slangily",
+   "SLEET": "Icy mix on the windshield",
+   "SURE": "\"You bet!\"",
+   "CAPS": "Bottle tops, or upper limits",
+   "HURLS": "Throws hard",
+   "ADIEU": "Farewell, in Paris",
+   "TIMER": "Kitchen gadget that goes ding",
+   "TOTE": "Canvas bag"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-56",
+  "title": "Deep End",
+  "author": "Puzzler",
+  "date": "2026-12-17",
+  "grid": [
+   "#SWIM",
+   "#PITA",
+   "WIDEN",
+   "ATOM#",
+   "NEWS#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "hard",
+   "themeType": "themeless",
+   "clueStyle": "wordplay-heavy",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Vertical pairs of blocks top-left and bottom-right, a new mini shape. Hard, wordplay-heavy clues with one '?' clue. No 4+ letter repeats against inventory."
+  },
+  "clues": {
+   "SWIM": "Do the crawl, say",
+   "PITA": "Pocket you can eat",
+   "WIDEN": "Let out, as a waistline",
+   "ATOM": "Tiny thing that's mostly empty space",
+   "NEWS": "It breaks without making a sound?",
+   "WAN": "Pale as a ghost",
+   "SPITE": "Cut off one's nose to ___ one's face",
+   "WIDOW": "Black ___ (eight-legged menace)",
+   "ITEMS": "Couples in the gossip columns",
+   "MAN": "Isle of ___ (Irish Sea island)"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-57",
+  "title": "Bake Sale",
+  "author": "Puzzler",
+  "date": "2026-12-18",
+  "grid": [
+   "ETCH#",
+   "BRAY#",
+   "BUNDT",
+   "#TORO",
+   "#HEAP"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "straight",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Vertical pairs of blocks top-right and bottom-left. Easy, straight clues. One 4+ letter repeat against inventory."
+  },
+  "clues": {
+   "ETCH": "Engrave",
+   "BRAY": "Donkey's call",
+   "BUNDT": "Ring-shaped cake",
+   "TORO": "Bull, in a Spanish ring",
+   "HEAP": "Big pile",
+   "EBB": "Go out, as the tide",
+   "TRUTH": "\"The whole ___ and nothing but\"",
+   "CANOE": "Paddler's craft",
+   "HYDRA": "Many-headed monster Hercules fought",
+   "TOP": "Jar lid"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-58",
+  "title": "On the Level",
+  "author": "Puzzler",
+  "date": "2026-12-19",
+  "grid": [
+   "##COW",
+   "PROVE",
+   "LEVEL",
+   "UPEND",
+   "GOT##"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Horizontal block pairs top-left and bottom-right. Medium, mixed clues with one '?' clue. One 4+ letter repeat against inventory."
+  },
+  "clues": {
+   "COW": "Intimidate",
+   "PROVE": "Show to be true",
+   "LEVEL": "Like a picture hung just right",
+   "UPEND": "Turn on its head",
+   "GOT": "Understood",
+   "PLUG": "Shameless promotion",
+   "REPO": "Car taken back for missed payments, informally",
+   "COVET": "\"Thou shalt not ___\"",
+   "OVEN": "Place for a bun, idiomatically?",
+   "WELD": "Join with a torch"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-59",
+  "title": "Edge Case",
+  "author": "Puzzler",
+  "date": "2026-12-20",
+  "grid": [
+   "AFT##",
+   "CLIFF",
+   "TONAL",
+   "SWEDE",
+   "##SEA"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "hard",
+   "themeType": "themeless",
+   "clueStyle": "misdirection",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Horizontal block pairs top-right and bottom-left. Hard, misdirection-leaning clues with one '?' clue. One 4+ letter repeat against inventory."
+  },
+  "clues": {
+   "AFT": "Where the rudder is, roughly",
+   "CLIFF": "Edge you don't want to go over",
+   "TONAL": "Relating to pitch",
+   "SWEDE": "Stockholm native",
+   "SEA": "Body with a floor?",
+   "ACTS": "Plays a part",
+   "FLOW": "Rapper's rhythm",
+   "TINES": "Fork points",
+   "FADE": "Haircut that's short on the sides",
+   "FLEA": "Circus performer that's hard to spot"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-60",
+  "title": "Mic Check",
+  "author": "Puzzler",
+  "date": "2026-12-21",
+  "grid": [
+   "CHASM",
+   "HELLO",
+   "ENTER",
+   "SCOPE",
+   "TESTS"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Fully open 5x5, no blocks. Medium, mixed clues. One 4+ letter repeat against inventory."
+  },
+  "clues": {
+   "CHASM": "Wide gap",
+   "HELLO": "\"Is this thing on?\" opener",
+   "ENTER": "Key below Backspace",
+   "SCOPE": "Range of a project",
+   "TESTS": "Midterms and finals",
+   "CHEST": "Pirate's treasure holder",
+   "HENCE": "Therefore",
+   "ALTOS": "Choir section",
+   "SLEPT": "Got some shut-eye",
+   "MORES": "Social customs"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-61",
+  "title": "Must-See",
+  "author": "Puzzler",
+  "date": "2026-12-22",
+  "grid": [
+   "#MUST",
+   "MANTA",
+   "ACTOR",
+   "TRIOS",
+   "HOLD#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "straight",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Single blocks top-left and bottom-right. Easy, straight clues. No 4+ letter repeats against inventory."
+  },
+  "clues": {
+   "MUST": "Absolute necessity",
+   "MANTA": "Ray with \"wings\"",
+   "ACTOR": "Cast member",
+   "TRIOS": "Jazz club threesomes",
+   "HOLD": "\"Please ___\" (phone message)",
+   "MATH": "Subject with word problems",
+   "MACRO": "Opposite of micro",
+   "UNTIL": "Up to the time that",
+   "STOOD": "Was upright",
+   "TARS": "Old salts"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-62",
+  "title": "Doorbuster",
+  "author": "Puzzler",
+  "date": "2026-12-23",
+  "grid": [
+   "##DAY",
+   "#SALE",
+   "CHIMP",
+   "OARS#",
+   "WHY##"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Staircase blocks top-left and bottom-right. Medium, mixed clues with two fill-in-the-blanks. No 4+ letter repeats against inventory."
+  },
+  "clues": {
+   "DAY": "Calendar square",
+   "SALE": "Doorbuster event",
+   "CHIMP": "Primate known for using tools",
+   "OARS": "Rowing crew's gear",
+   "WHY": "\"___ not?\"",
+   "COW": "\"Holy ___!\"",
+   "SHAH": "Former Iranian ruler",
+   "DAIRY": "Supermarket section with milk and cheese",
+   "ALMS": "Charity handouts",
+   "YEP": "Casual affirmative"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-63",
+  "title": "Fall Guy",
+  "author": "Puzzler",
+  "date": "2026-12-24",
+  "grid": [
+   "#MAP#",
+   "SONAR",
+   "KITTY",
+   "AROSE",
+   "#ANY#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "trivia",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Corner blocks in all four corners. Easy, trivia-leaning clues. No 4+ letter repeats against inventory."
+  },
+  "clues": {
+   "MAP": "Road trip aid",
+   "SONAR": "Sub's detection system",
+   "KITTY": "Poker pot",
+   "AROSE": "Got out of bed",
+   "ANY": "\"Is there ___ chance...?\"",
+   "SKA": "Genre for the Specials or early No Doubt",
+   "MOIRA": "Catherine O'Hara's \"Schitt's Creek\" role",
+   "ANTON": "Chekhov or Yelchin",
+   "PATSY": "Easy mark",
+   "RYE": "Deli bread choice"
+  },
+  "addedDate": "2026-11-30"
+ },
+ {
+  "id": "puzzler-mini-37",
+  "title": "Blank Verse",
+  "author": "Puzzler",
+  "date": "2026-11-28",
+  "grid": [
+   "ODD##",
+   "FARM#",
+   "FREAK",
+   "#NAME",
+   "##MAY"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "fill-in-the-blank",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Staircase blocks top-right and bottom-left, a shape the minis haven't used. Easy, with every clue a fill-in-the-blank. No names or crosswordese. Checked against shipped, queued and held inventory and the current stoplist."
+  },
+  "clues": {
+   "ODD": "___ one out",
+   "FARM": "___-to-table (restaurant buzzword)",
+   "FREAK": "Control ___",
+   "NAME": "\"Hello, my ___ is ...\"",
+   "MAY": "\"___ I help you?\"",
+   "OFF": "Day ___ (time away from work)",
+   "DARN": "\"___ it!\"",
+   "DREAM": "___ team",
+   "MAMA": "___ Bear (one of Goldilocks's hosts)",
+   "KEY": "___ lime pie"
+  },
+  "addedDate": "2026-11-30"
  }
 ]
