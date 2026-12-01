@@ -8888,5 +8888,117 @@ const PUZZLES=[
     "7": "___ lime pie"
    }
   }
+ },
+ {
+  "id": "puzzler-11-29",
+  "title": "Rhyme Scheme",
+  "author": "Puzzler",
+  "date": "2026-12-08",
+  "grid": [
+   "##TOP##BAH#",
+   "#JAIL#TIRE#",
+   "HURLYBURLY#",
+   "ANT##UNDO##",
+   "STAB#RIM###",
+   "HARUMSCARUM",
+   "###SEA#NANA",
+   "##TSAR##PIN",
+   "#HOITYTOITY",
+   "#INNS#IDES#",
+   "#PEG##PER##"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "easy",
+   "themeType": "rhyming reduplication",
+   "clueStyle": "straight",
+   "source": "original",
+   "wordCount": 38,
+   "notes": "Three symmetric theme entries (10/11/10) built on a fresh mechanism: each is a rhyming reduplicative phrase, and all three share the same first letter as a bonus. Easy, straight clues. 38 words, 34 blocks. Checked against shipped, queued, held and parked inventory and the current stoplist."
+  },
+  "addedDate": "2026-12-01",
+  "clues": {
+   "across": {
+    "1": "Spinning toy",
+    "4": "Scrooge's grumble",
+    "7": "Monopoly corner",
+    "8": "Run out of steam",
+    "9": "Uproar",
+    "11": "Tiny worker in a colony",
+    "12": "Ctrl+Z command",
+    "13": "Take a ___ at (try)",
+    "15": "Hoop's edge",
+    "16": "Reckless and disorganized",
+    "21": "Sailor's domain",
+    "22": "Grandmother, to a toddler",
+    "23": "Ivan the Terrible, for one",
+    "24": "Bowling target",
+    "25": "Snobbish",
+    "28": "Roadside lodgings",
+    "29": "March 15, famously",
+    "30": "Coat hook",
+    "31": "Miles ___ gallon"
+   },
+   "down": {
+    "1": "Sauce served with fish and chips",
+    "2": "Olive product",
+    "3": "Toilet paper layer",
+    "4": "2014 Michael Keaton Best Picture winner",
+    "5": "Guthrie of \"Alice's Restaurant\"",
+    "6": "\"Hi there!\"",
+    "7": "Military group that seizes power",
+    "8": "Loose garment of ancient Rome",
+    "9": "Corned beef dish",
+    "10": "Scholarship, in Scotland",
+    "14": "Clearing restaurant tables",
+    "17": "Deli counter offerings",
+    "18": "Musketeer's sword",
+    "19": "Inches and ounces",
+    "20": "Lots",
+    "23": "Muscle definition",
+    "25": "Joint replaced in some surgeries",
+    "26": "Server's reward",
+    "27": "Keats poem form"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-38",
+  "title": "Open House",
+  "author": "Puzzler",
+  "date": "2026-11-30",
+  "grid": [
+   "PATHS",
+   "AWAIT",
+   "RALLY",
+   "TROLL",
+   "SENSE"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "wordplay",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "A fully open 5x5 with no black squares, which the title nods to. Medium, with a couple of playful clues. No names, abbreviations or crosswordese, and no cross-puzzle repeats. Checked against shipped, queued and held inventory and the current stoplist."
+  },
+  "addedDate": "2026-12-01",
+  "clues": {
+   "across": {
+    "1": "Garden walkways",
+    "6": "Hold out for",
+    "7": "Ninth-inning comeback, say",
+    "8": "Bridge dweller in a fairy tale, or a nasty commenter online",
+    "9": "Sight or smell"
+   },
+   "down": {
+    "1": "Lines drawn with a comb?",
+    "2": "In the know",
+    "3": "Eagle's grabber",
+    "4": "Rolling landscape features",
+    "5": "Flair"
+   }
+  }
  }
 ];
