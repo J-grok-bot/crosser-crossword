@@ -9000,5 +9000,123 @@ const PUZZLES=[
     "5": "Flair"
    }
   }
+ },
+ {
+  "id": "puzzler-11-25",
+  "title": "Card Catalog",
+  "author": "Puzzler",
+  "date": "2026-12-05",
+  "grid": [
+   "LOT#ONUS###",
+   "OHO#AFFORD#",
+   "WILDFLOWER#",
+   "#ODE####COP",
+   "###AYES#AVA",
+   "SCOREKEEPER",
+   "ILL#PEAL###",
+   "POD####MIR#",
+   "#GIFTBASKET",
+   "#SEASON#EVA",
+   "###RAPT#ASP"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "easy",
+   "themeType": "word-before",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 44,
+   "notes": "Word-before theme with the title as the revealer: the first word of each of the three symmetric long answers (10/11/10 on rows 3, 6 and 9) can precede CARD. Easy, mixed clues with three '?' clues. 32 blocks, 44 words. Checked against shipped, queued, held and parked inventory and the current stoplist."
+  },
+  "addedDate": "2026-12-02",
+  "clues": {
+   "across": {
+    "1": "Parking area",
+    "4": "Burden of proof",
+    "8": "\"Well, look what I found!\"",
+    "9": "Have the means for",
+    "12": "Bloomer that doesn't need a gardener?",
+    "14": "Keats poem, perhaps",
+    "15": "Patrol car occupant",
+    "17": "Supporting votes in the House",
+    "21": "Director DuVernay",
+    "22": "Official tallying the points",
+    "26": "Home sick",
+    "27": "Burst from a belfry",
+    "28": "Where peas share close quarters?",
+    "29": "Space station that splashed down in 2001",
+    "32": "Fruit-and-cheese present wrapped in cellophane",
+    "38": "Add salt and pepper to",
+    "39": "Actress Longoria",
+    "40": "Totally absorbed",
+    "41": "Cleopatra's snake"
+   },
+   "down": {
+    "1": "Moo, cow-style",
+    "2": "Buckeye State",
+    "3": "Spilled the beans",
+    "4": "Lummox",
+    "5": "League with a draft every April",
+    "6": "Possible flying saucer, for short",
+    "7": "Scatter in a furrow",
+    "10": "Quick rundown of what you missed",
+    "11": "Got behind the wheel",
+    "13": "Letter opener?",
+    "16": "Expected score on a hole",
+    "18": "Slangy \"sure\"",
+    "19": "Squeeze (out)",
+    "20": "The Mediterranean, e.g.",
+    "22": "Tiny taste of a drink",
+    "23": "Dutch wooden shoes",
+    "24": "Song from way back",
+    "25": "Shade trees along many a Main Street",
+    "30": "Store with flat-pack furniture",
+    "31": "Guns, as an engine",
+    "33": "Not near",
+    "34": "Airport screening org.",
+    "35": "Bounce to the beat",
+    "36": "Tiny picnic crasher",
+    "37": "Choose for a role"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-40",
+  "title": "Night Owls",
+  "author": "Puzzler",
+  "date": "2026-12-02",
+  "grid": [
+   "OLD##",
+   "WORTH",
+   "LOUIE",
+   "SPIKE",
+   "##DID"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "straight",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Two-square blocks top-right and bottom-left. Easy, with quick straight clues. No crosswordese; one cartoon name and one cross-puzzle 4-letter repeat. Checked against shipped, queued and held inventory and the current stoplist."
+  },
+  "addedDate": "2026-12-02",
+  "clues": {
+   "across": {
+    "1": "Like vintage vinyl",
+    "4": "Value",
+    "7": "Huey and Dewey's brother",
+    "8": "Volleyball smash",
+    "9": "Carried out"
+   },
+   "down": {
+    "1": "Night hooters",
+    "2": "Racetrack circuit",
+    "3": "Ancient Celtic priest",
+    "5": "___ torch (backyard luau light)",
+    "6": "Take to heart, as advice"
+   }
+  }
  }
 ];
