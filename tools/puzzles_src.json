@@ -8900,5 +8900,116 @@
    "HEED": "Take to heart, as advice"
   },
   "addedDate": "2026-12-02"
+ },
+ {
+  "id": "puzzler-11-30",
+  "title": "Two-Way Street",
+  "author": "Puzzler",
+  "date": "2026-12-10",
+  "grid": [
+   "CBS##SIDE##",
+   "OILS#EVIL##",
+   "NOONDAYSUN#",
+   "##TOE###DON",
+   "###WAS#VETO",
+   "LEVELHEADED",
+   "AMID#YAP###",
+   "BIT###SOW##",
+   "#RADARTRAPS",
+   "##LUXE#SLIT",
+   "##SEEM##KEY"
+  ],
+  "phrases": [
+   "NOONDAYSUN"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "hard",
+   "themeType": "letter pattern (each theme answer opens with a palindrome, as the title hints)",
+   "clueStyle": "misdirection",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Three symmetric theme entries (10/11/10), each beginning with a word that reads the same in both directions. Hard, misdirection-leaning clues with several '?' clues. 42 words. Checked against shipped, queued, held and parked inventory and the current stoplist."
+  },
+  "clues": {
+   "SIDE": "Fries, often",
+   "EVIL": "Villainous",
+   "NOONDAYSUN": "It's directly overhead at lunchtime",
+   "TOE": "It's often stubbed",
+   "DON": "Mafia boss",
+   "WAS": "\"It ___ a dark and stormy night\"",
+   "VETO": "Presidential \"no\"",
+   "LEVELHEADED": "Calm in a crisis",
+   "AMID": "Surrounded by",
+   "YAP": "Chihuahua chatter",
+   "BIT": "Horse's mouthpiece",
+   "SOW": "Mother of a litter",
+   "RADARTRAPS": "Spots where lead feet get caught?",
+   "LUXE": "Fancy, in ad-speak",
+   "SLIT": "Skirt opening",
+   "SEEM": "Appear",
+   "KEY": "It might be hidden under the doormat",
+   "LAB": "Place for test tubes, or a retriever",
+   "EMIR": "Kuwaiti ruler",
+   "VITALS": "Pulse and blood pressure, for two",
+   "SNOWED": "Fooled, informally",
+   "DUE": "Owed",
+   "DEAL": "Pass out cards",
+   "AXE": "Give the ___ (fire)",
+   "SEA": "Salty expanse",
+   "SHY": "Like a wallflower",
+   "REM": "Dream stage of sleep",
+   "IVY": "League with eight members?",
+   "EAST": "Where the sun comes up",
+   "DIS": "Trash-talk",
+   "VAPORS": "Steam and mist",
+   "ELUDED": "Gave the slip",
+   "WALK": "Result of ball four",
+   "NOTE": "Something a teacher sends home",
+   "PIE": "Kind of chart with slices",
+   "NOD": "Gesture of agreement",
+   "STY": "Messy room, metaphorically",
+   "CBS": "Network with an eye logo",
+   "OILS": "Gallery works, perhaps",
+   "BIO": "Life story, in brief",
+   "CON": "Argument against",
+   "SLOT": "Opening in a schedule"
+  },
+  "addedDate": "2026-12-03"
+ },
+ {
+  "id": "puzzler-mini-41",
+  "title": "Peace Talks",
+  "author": "Puzzler",
+  "date": "2026-12-03",
+  "grid": [
+   "##AIM",
+   "TRUCE",
+   "HIDES",
+   "ACIDS",
+   "WHO##"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Two-square blocks top-left and bottom-right. Medium, with a mix of plain and playful clues. No names, abbreviations or crosswordese; one cross-puzzle 4-letter repeat. Checked against shipped, queued and held inventory and the current stoplist."
+  },
+  "clues": {
+   "AIM": "Point, as a camera",
+   "TRUCE": "Cease-fire",
+   "HIDES": "Stays out of sight",
+   "ACIDS": "Vinegar and lemon juice, chemically",
+   "WHO": "Owl's question?",
+   "THAW": "Unfreeze",
+   "RICH": "Like a decadent chocolate cake",
+   "AUDIO": "Sound track?",
+   "ICED": "Like some tea",
+   "MESS": "Teen's bedroom, stereotypically"
+  },
+  "addedDate": "2026-12-03"
  }
 ]
