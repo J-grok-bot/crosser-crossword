@@ -9011,5 +9011,118 @@
    "MESS": "Teen's bedroom, stereotypically"
   },
   "addedDate": "2026-12-03"
+ },
+ {
+  "id": "puzzler-11-32",
+  "title": "Deck the Halls",
+  "author": "Puzzler",
+  "date": "2026-12-12",
+  "grid": [
+   "WHO##BAD###",
+   "EAR#SOLID##",
+   "TREETOPPER#",
+   "STONE###BAM",
+   "###DIS#MUSE",
+   "SILENTNIGHT",
+   "ARID#YAM###",
+   "WON###VIOLA",
+   "#NUTCRACKER",
+   "##SHOAL#RAM",
+   "###YON##ANY"
+  ],
+  "phrases": [
+   "TREETOPPER",
+   "SILENTNIGHT",
+   "NUTCRACKER"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "easy",
+   "themeType": "mini theme (Christmas season nod)",
+   "clueStyle": "trivia",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Three symmetric seasonal theme entries (10/11/10) for a mid-December slot, with a few holiday touches in the fill clues. Easy, trivia-leaning clues. 42 words. Checked against shipped, queued, held and parked inventory and the current stoplist."
+  },
+  "clues": {
+   "WHO": "\"Horton Hears a ___!\"",
+   "BAD": "Naughty, on Santa's list",
+   "EAR": "Corn unit",
+   "SOLID": "Rock-___ (dependable)",
+   "TREETOPPER": "Star or angel at the very top",
+   "STONE": "Kidney ___",
+   "BAM": "Emeril's catchphrase",
+   "DIS": "Put down, slangily",
+   "MUSE": "Calliope or Clio",
+   "SILENTNIGHT": "Carol first sung in an Austrian church in 1818",
+   "ARID": "Like the Sahara",
+   "YAM": "Thanksgiving tuber",
+   "WON": "Came in first",
+   "VIOLA": "Instrument a bit bigger than a violin",
+   "NUTCRACKER": "Wooden soldier in a Tchaikovsky ballet",
+   "SHOAL": "Sandbar",
+   "RAM": "Butt heads",
+   "YON": "\"Round ___ virgin\" (carol lyric)",
+   "ANY": "\"___ questions?\"",
+   "WETS": "Dampens",
+   "SAW": "Carpenter's cutter",
+   "HART": "Kevin of the \"Jumanji\" reboots",
+   "IRON": "Press, as shirts",
+   "OREO": "Cookie left out for Santa, perhaps",
+   "LINUS": "Blanket holder in \"A Charlie Brown Christmas\"",
+   "ENDED": "Came to a close",
+   "THY": "\"Hallowed be ___ name\"",
+   "STEIN": "Oktoberfest mug",
+   "COO": "Dove's sound",
+   "BOO": "Halloween shout",
+   "STY": "Pig's home",
+   "RAN": "Hightailed it",
+   "ALP": "Swiss peak",
+   "NAVAL": "Like the academy at Annapolis",
+   "DIP": "Partner for chips",
+   "MIMIC": "Copycat",
+   "DEBUG": "Fix, as code",
+   "OKRA": "Gumbo pod",
+   "RASH": "Hasty",
+   "LEAN": "Like a good cut of meat",
+   "MET": "Encountered",
+   "ARMY": "Navy's football rival"
+  },
+  "addedDate": "2026-12-04"
+ },
+ {
+  "id": "puzzler-mini-64",
+  "title": "Encore",
+  "author": "Puzzler",
+  "date": "2026-12-25",
+  "grid": [
+   "BAKE#",
+   "ICONS",
+   "BRAVA",
+   "SILOS",
+   "#DAYS"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Single blocks top-right and bottom-left. Medium, mixed clues with one '?' clue. One 4+ letter repeat against shipped and queued inventory; zero stoplist hits."
+  },
+  "clues": {
+   "BAKE": "Make muffins, say",
+   "ICONS": "Legends, or little desktop pictures",
+   "BRAVA": "Cheer for a soprano",
+   "SILOS": "Tall storage on a farm",
+   "DAYS": "They're counted down on an Advent calendar",
+   "BIBS": "Lobster-dinner accessories",
+   "ACRID": "Sharp and bitter, as smoke",
+   "KOALA": "Bear that isn't really a bear?",
+   "ENVOY": "Diplomatic messenger",
+   "SASS": "Lip, so to speak"
+  },
+  "addedDate": "2026-12-04"
  }
 ]
