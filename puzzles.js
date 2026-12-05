@@ -9350,5 +9350,117 @@ const PUZZLES=[
     "6": "Lip, so to speak"
    }
   }
+ },
+ {
+  "id": "puzzler-11-28",
+  "title": "Second Wind",
+  "author": "Puzzler",
+  "date": "2026-12-09",
+  "grid": [
+   "##SOS##POP#",
+   "SPAWN#CODE#",
+   "ALLNIGHTER#",
+   "RAT#PEAT###",
+   "ACE##LIE###",
+   "NEDFLANDERS",
+   "###OAT##BOA",
+   "###UNIT#BUG",
+   "#ADRENALINE",
+   "#GUTS#PONDS",
+   "#OOH##EGG##"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 38,
+   "notes": "Themeless 11x11 (a first for the midi run): three long marquee entries across rows 3, 6 and 9, low word count, 34 blocks. Medium, mixed clues with three '?' clues. Checked against shipped, queued, held and parked inventory and the current stoplist."
+  },
+  "addedDate": "2026-12-05",
+  "clues": {
+   "across": {
+    "1": "Message in a bottle, perhaps",
+    "4": "Burst, as a balloon",
+    "7": "Lay eggs, as salmon",
+    "9": "What a programmer writes",
+    "10": "Cram session that ends at sunrise",
+    "12": "Squeal to the cops",
+    "13": "Bog fuel",
+    "14": "Expert flier",
+    "15": "Fib",
+    "16": "Simpsons neighbor who says \"Hi-diddly-ho!\"",
+    "22": "Granola grain",
+    "23": "Snake that squeezes",
+    "24": "Military group",
+    "26": "Glitch",
+    "27": "Rush from a roller coaster",
+    "30": "Nerve",
+    "31": "Places for lily pads",
+    "32": "Sound at a fireworks show",
+    "33": "Urge (on)"
+   },
+   "down": {
+    "1": "Like most pretzels",
+    "2": "Fess up to",
+    "3": "Real bargain, to a Brit",
+    "4": "Like a windowsill plant",
+    "5": "Poem of praise",
+    "6": "Each",
+    "7": "Plastic wrap brand",
+    "8": "Second, at the racetrack",
+    "9": "Bike part that may need oil",
+    "11": "Jell-O base",
+    "17": "Like the quarter that ends a football game",
+    "18": "Bowling alley features",
+    "19": "Receding, as the tide",
+    "20": "Bar order for the whole table?",
+    "21": "Wise ones",
+    "25": "Record",
+    "27": "Word after \"years\" or \"moments\"",
+    "28": "Pair",
+    "29": "Captain's record"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-65",
+  "title": "On Tiptoe",
+  "author": "Puzzler",
+  "date": "2026-12-26",
+  "grid": [
+   "##TIP",
+   "ABIDE",
+   "LEMON",
+   "BAILS",
+   "ADD##"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on a 4-block TL/BR shape. Mixed clues with a couple of question-mark entries. Medium."
+  },
+  "addedDate": "2026-12-05",
+  "clues": {
+   "across": {
+    "1": "Pointy end",
+    "4": "Put up with",
+    "6": "Dud on a used-car lot?",
+    "7": "Hay bundles",
+    "8": "Put in, as a pinch of salt"
+   },
+   "down": {
+    "1": "Easily spooked",
+    "2": "Object of worship",
+    "3": "Writes, as a novel",
+    "4": "Gaelic name for Scotland",
+    "5": "Bit of a necklace"
+   }
+  }
  }
 ];
