@@ -9462,5 +9462,119 @@ const PUZZLES=[
     "5": "Bit of a necklace"
    }
   }
+ },
+ {
+  "id": "puzzler-11-35",
+  "title": "Quote Unquote",
+  "author": "Puzzler",
+  "date": "2026-12-15",
+  "grid": [
+   "EBB###ELM##",
+   "KAY###TOE##",
+   "GREATSCOTT#",
+   "###WITH#HUB",
+   "#BLADE#SARI",
+   "BOOKEMDANNO",
+   "URGE#MODES#",
+   "BEG#DEJA###",
+   "#DIDIDOTHAT",
+   "##NUN###UGH",
+   "##GEE###TOY"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "easy",
+   "themeType": "category (famous screen catchphrases)",
+   "clueStyle": "trivia",
+   "source": "original",
+   "wordCount": 40,
+   "notes": "Three symmetric theme entries (10/11/10), each a well-known catchphrase from film or TV. Easy, trivia-leaning clues. 40 words. Checked against shipped, queued, held and parked inventory and the current stoplist."
+  },
+  "addedDate": "2026-12-06",
+  "clues": {
+   "across": {
+    "1": "Recede",
+    "4": "Shade tree on Main Street",
+    "7": "Mary ___ (cosmetics company)",
+    "8": "Part of a sock that wears thin",
+    "9": "Doc Brown's exclamation in \"Back to the Future\"",
+    "14": "Accompanying",
+    "15": "Airline's home base",
+    "17": "Blender part",
+    "19": "Draped garment worn in Mumbai",
+    "20": "\"Hawaii Five-0\" catchphrase",
+    "22": "Strong desire",
+    "23": "Ways of doing things",
+    "24": "Ask on bended knee",
+    "25": "___ vu",
+    "26": "Steve Urkel's catchphrase on \"Family Matters\"",
+    "31": "Sister of the cloth",
+    "32": "\"Yuck!\"",
+    "33": "\"Golly!\"",
+    "34": "Stocking stuffer, maybe"
+   },
+   "down": {
+    "1": "Heart test, briefly",
+    "2": "Place where everybody knows your name, in a sitcom theme",
+    "3": "\"See you later!\"",
+    "4": "Decorate glass using acid",
+    "5": "British restroom",
+    "6": "Main component of natural gas",
+    "10": "Up and about",
+    "11": "Moon-driven rise and fall",
+    "12": "Originated (from)",
+    "13": "Rotates",
+    "16": "Author blurb",
+    "17": "Twiddling one's thumbs",
+    "18": "Timber industry work",
+    "19": "Egyptian president who signed the Camp David Accords",
+    "20": "Buddy, in old slang",
+    "21": "Karate school",
+    "25": "Eat out",
+    "27": "Payable",
+    "28": "Quarterback's call",
+    "29": "Long ___ (once upon a time)",
+    "30": "Possessive in old hymns"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-66",
+  "title": "Late Hours",
+  "author": "Puzzler",
+  "date": "2026-12-27",
+  "grid": [
+   "#COW#",
+   "THREE",
+   "VIGIL",
+   "SNARK",
+   "#AND#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on a four-corner / plus shape. Mixed clues with a couple of question-mark entries. Medium."
+  },
+  "addedDate": "2026-12-06",
+  "clues": {
+   "across": {
+    "1": "Barn animal that moos",
+    "4": "Crowd, in a saying?",
+    "6": "Nighttime watch",
+    "7": "Sarcastic jab",
+    "8": "Furthermore"
+   },
+   "down": {
+    "1": "Fine dinnerware",
+    "2": "Piped church instrument",
+    "3": "Downright bizarre",
+    "4": "Living-room screens",
+    "5": "Large deer of the Rockies"
+   }
+  }
  }
 ];

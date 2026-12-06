@@ -9229,5 +9229,117 @@
    "PENS": "Writes, as a novel"
   },
   "addedDate": "2026-12-05"
+ },
+ {
+  "id": "puzzler-11-35",
+  "title": "Quote Unquote",
+  "author": "Puzzler",
+  "date": "2026-12-15",
+  "grid": [
+   "EBB###ELM##",
+   "KAY###TOE##",
+   "GREATSCOTT#",
+   "###WITH#HUB",
+   "#BLADE#SARI",
+   "BOOKEMDANNO",
+   "URGE#MODES#",
+   "BEG#DEJA###",
+   "#DIDIDOTHAT",
+   "##NUN###UGH",
+   "##GEE###TOY"
+  ],
+  "phrases": [
+   "GREATSCOTT",
+   "BOOKEMDANNO",
+   "DIDIDOTHAT"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "easy",
+   "themeType": "category (famous screen catchphrases)",
+   "clueStyle": "trivia",
+   "source": "original",
+   "wordCount": 40,
+   "notes": "Three symmetric theme entries (10/11/10), each a well-known catchphrase from film or TV. Easy, trivia-leaning clues. 40 words. Checked against shipped, queued, held and parked inventory and the current stoplist."
+  },
+  "clues": {
+   "EBB": "Recede",
+   "ELM": "Shade tree on Main Street",
+   "KAY": "Mary ___ (cosmetics company)",
+   "TOE": "Part of a sock that wears thin",
+   "GREATSCOTT": "Doc Brown's exclamation in \"Back to the Future\"",
+   "WITH": "Accompanying",
+   "HUB": "Airline's home base",
+   "BLADE": "Blender part",
+   "SARI": "Draped garment worn in Mumbai",
+   "BOOKEMDANNO": "\"Hawaii Five-0\" catchphrase",
+   "URGE": "Strong desire",
+   "MODES": "Ways of doing things",
+   "BEG": "Ask on bended knee",
+   "DEJA": "___ vu",
+   "DIDIDOTHAT": "Steve Urkel's catchphrase on \"Family Matters\"",
+   "NUN": "Sister of the cloth",
+   "UGH": "\"Yuck!\"",
+   "GEE": "\"Golly!\"",
+   "TOY": "Stocking stuffer, maybe",
+   "EKG": "Heart test, briefly",
+   "BUB": "Buddy, in old slang",
+   "BAR": "Place where everybody knows your name, in a sitcom theme",
+   "BORED": "Twiddling one's thumbs",
+   "BYE": "\"See you later!\"",
+   "LOGGING": "Timber industry work",
+   "AWAKE": "Up and about",
+   "DUE": "Payable",
+   "TIDE": "Moon-driven rise and fall",
+   "DINE": "Eat out",
+   "STEMMED": "Originated (from)",
+   "ETCH": "Decorate glass using acid",
+   "DOJO": "Karate school",
+   "LOO": "British restroom",
+   "SADAT": "Egyptian president who signed the Camp David Accords",
+   "METHANE": "Main component of natural gas",
+   "HUT": "Quarterback's call",
+   "TURNS": "Rotates",
+   "AGO": "Long ___ (once upon a time)",
+   "BIO": "Author blurb",
+   "THY": "Possessive in old hymns"
+  },
+  "addedDate": "2026-12-06"
+ },
+ {
+  "id": "puzzler-mini-66",
+  "title": "Late Hours",
+  "author": "Puzzler",
+  "date": "2026-12-27",
+  "grid": [
+   "#COW#",
+   "THREE",
+   "VIGIL",
+   "SNARK",
+   "#AND#"
+  ],
+  "phrases": [],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on a four-corner / plus shape. Mixed clues with a couple of question-mark entries. Medium."
+  },
+  "clues": {
+   "COW": "Barn animal that moos",
+   "THREE": "Crowd, in a saying?",
+   "VIGIL": "Nighttime watch",
+   "SNARK": "Sarcastic jab",
+   "AND": "Furthermore",
+   "TVS": "Living-room screens",
+   "CHINA": "Fine dinnerware",
+   "ORGAN": "Piped church instrument",
+   "WEIRD": "Downright bizarre",
+   "ELK": "Large deer of the Rockies"
+  },
+  "addedDate": "2026-12-06"
  }
 ]
