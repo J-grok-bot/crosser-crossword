@@ -9576,5 +9576,121 @@ const PUZZLES=[
     "5": "Large deer of the Rockies"
    }
   }
+ },
+ {
+  "id": "puzzler-11-38",
+  "title": "Unvarnished",
+  "author": "Puzzler",
+  "date": "2026-12-18",
+  "grid": [
+   "#STAIN#THEM",
+   "ALBINO#VIVA",
+   "FOOLSRUSHIN",
+   "RAN###SEAL#",
+   "ONE#RHETT##",
+   "###WEARS###",
+   "##PRESS#COW",
+   "#MAIL###LIE",
+   "WARTSANDALL",
+   "HIKE#SOURED",
+   "OMAR#STEED#"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Themeless 11x11 on an open two-long-entry shape. Mixed clues with a few question-mark entries. Medium."
+  },
+  "addedDate": "2026-12-07",
+  "clues": {
+   "across": {
+    "1": "Wine's reminder on a shirt, say",
+    "6": "The other side",
+    "10": "Like some white tigers",
+    "11": "Cry before 'Las Vegas'?",
+    "12": "They go where angels fear to tread, in a proverb",
+    "14": "Dashed off",
+    "15": "Envelope closer",
+    "16": "Unity",
+    "17": "Butler of 'Gone With the Wind'",
+    "19": "Sports, as a jacket",
+    "20": "The news media, collectively",
+    "21": "Dairy-farm resident",
+    "24": "Drop in a letter box",
+    "25": "Where a golf ball sits?",
+    "26": "Including every flaw",
+    "30": "Trail outing",
+    "31": "Turned, as milk",
+    "32": "Khayyam of the 'Rubaiyat'",
+    "33": "Trusty horse, in old tales"
+   },
+   "down": {
+    "1": "___-Kettering (cancer center)",
+    "2": "Steakhouse cut with a handle?",
+    "3": "Be under the weather",
+    "4": "Ways in, informally",
+    "5": "And not",
+    "6": "What rabbit ears once sat atop",
+    "7": "Drum-kit cymbals worked by a pedal",
+    "8": "The 'E' in a Star Wars empire",
+    "9": "Fellow",
+    "10": "Natural 'do popular in the '60s and '70s",
+    "13": "People with accounts",
+    "17": "Fishing-rod parts",
+    "18": "Possesses",
+    "19": "Byline earner",
+    "20": "Hooded winter coat",
+    "21": "Irish county west of Limerick",
+    "22": "Lubricated",
+    "23": "Fuse with heat",
+    "24": "Injure grievously",
+    "26": "The ___ ('Baba O'Riley' band)",
+    "27": "Stubborn beast",
+    "28": "Word of denial",
+    "29": "Expected, as a library book"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-67",
+  "title": "Plain Sight",
+  "author": "Puzzler",
+  "date": "2026-12-28",
+  "grid": [
+   "LIP##",
+   "ADOBE",
+   "MODEL",
+   "BLINK",
+   "##ADS"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on a 4-block TR/BL corner shape. Mixed clues. Medium."
+  },
+  "addedDate": "2026-12-07",
+  "clues": {
+   "across": {
+    "1": "Edge of a cup",
+    "4": "Sun-dried clay brick",
+    "7": "One walking the runway",
+    "8": "Quick closing of the eyes",
+    "9": "Sponsored spots in a magazine"
+   },
+   "down": {
+    "1": "Young sheep",
+    "2": "Figure on a pedestal",
+    "3": "Speakers' platforms",
+    "5": "Flex, as a knee",
+    "6": "Wapiti herd"
+   }
+  }
  }
 ];
