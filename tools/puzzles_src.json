@@ -9457,5 +9457,117 @@
    "ELKS": "Wapiti herd"
   },
   "addedDate": "2026-12-07"
+ },
+ {
+  "id": "puzzler-11-20",
+  "title": "Mop Tops",
+  "author": "Puzzler",
+  "date": "2026-12-01",
+  "grid": [
+   "##RYE###HAS",
+   "#SEAL##FINE",
+   "LADYMADONNA",
+   "EVE##ROUTE#",
+   "TOY##SON###",
+   "#YESTERDAY#",
+   "###TIN##DOE",
+   "#SAUNA##DUG",
+   "ALLMYLOVING",
+   "PULP##WING#",
+   "TRY###NAG##"
+  ],
+  "phrases": [
+   "LADYMADONNA",
+   "YESTERDAY",
+   "ALLMYLOVING"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "hard",
+   "themeType": "category (song titles by one band, which the title hints at)",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 40,
+   "notes": "Ratings brief: one name, no abbreviations or crosswordese. The theme answers are song titles by the band the title nods to, clued by year and lyric hints rather than by name. Hard, with a few misdirecting clues. Checked against shipped, queued and held inventory and the current stoplist."
+  },
+  "clues": {
+   "RYE": "Bread for pastrami, often",
+   "HAS": "Is holding",
+   "SEAL": "Close, as a deal",
+   "FINE": "Just okay",
+   "LADYMADONNA": "1968 single about an overstretched mother",
+   "EVE": "New Year's ___",
+   "ROUTE": "66, famously",
+   "TOY": "Fiddle (with)",
+   "SON": "Family-business heir, perhaps",
+   "YESTERDAY": "1965 ballad about troubles that once seemed far away",
+   "TIN": "Element with the symbol Sn",
+   "DOE": "Female deer",
+   "SAUNA": "Hot room at a spa",
+   "DUG": "Excavated",
+   "ALLMYLOVING": "1963 song promising to write home every day",
+   "PULP": "___ Fiction (1994 film)",
+   "WING": "Improvise, with \"it\"",
+   "TRY": "Attempt",
+   "NAG": "Pester",
+   "LET": "Allow",
+   "APT": "Suitable",
+   "SAVOY": "Crinkly cabbage variety",
+   "SLUR": "Run words together",
+   "REDEYE": "Overnight flight",
+   "ALLY": "Partner",
+   "YAY": "Cry of joy",
+   "STUMP": "Campaign platform",
+   "ELM": "Shade tree",
+   "TINY": "Wee",
+   "ARSENAL": "Weapons stockpile",
+   "DOOR": "Entry point",
+   "OWN": "Admit to, as a mistake",
+   "FOUND": "Start up",
+   "VIA": "Through",
+   "HINT": "Nudge in the right direction",
+   "ADDING": "Tacking on",
+   "ANNE": "Princess in the British royal family",
+   "YOUNG": "Youthful",
+   "SEA": "Main body?",
+   "EGG": "Omelet base"
+  },
+  "addedDate": "2026-12-08"
+ },
+ {
+  "id": "puzzler-mini-68",
+  "title": "Open Air",
+  "author": "Puzzler",
+  "date": "2026-12-29",
+  "grid": [
+   "#HACK",
+   "CABIN",
+   "OZONE",
+   "DEUCE",
+   "ALTO#"
+  ],
+  "phrases": [],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on a 2-block TL/BR shape. Mixed clues with a couple of question-mark entries. Medium."
+  },
+  "clues": {
+   "HACK": "Chop roughly",
+   "CABIN": "Rustic woods retreat",
+   "OZONE": "Protective atmospheric layer",
+   "DEUCE": "40-40, in tennis",
+   "ALTO": "Voice between tenor and soprano",
+   "CODA": "Musical ending",
+   "HAZEL": "Light-brown eye color",
+   "ABOUT": "On the subject of",
+   "CINCO": "Spanish for five",
+   "KNEE": "Leg joint"
+  },
+  "addedDate": "2026-12-08"
  }
 ]

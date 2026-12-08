@@ -9692,5 +9692,119 @@ const PUZZLES=[
     "6": "Wapiti herd"
    }
   }
+ },
+ {
+  "id": "puzzler-11-20",
+  "title": "Mop Tops",
+  "author": "Puzzler",
+  "date": "2026-12-01",
+  "grid": [
+   "##RYE###HAS",
+   "#SEAL##FINE",
+   "LADYMADONNA",
+   "EVE##ROUTE#",
+   "TOY##SON###",
+   "#YESTERDAY#",
+   "###TIN##DOE",
+   "#SAUNA##DUG",
+   "ALLMYLOVING",
+   "PULP##WING#",
+   "TRY###NAG##"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "hard",
+   "themeType": "category (song titles by one band, which the title hints at)",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 40,
+   "notes": "Ratings brief: one name, no abbreviations or crosswordese. The theme answers are song titles by the band the title nods to, clued by year and lyric hints rather than by name. Hard, with a few misdirecting clues. Checked against shipped, queued and held inventory and the current stoplist."
+  },
+  "addedDate": "2026-12-08",
+  "clues": {
+   "across": {
+    "1": "Bread for pastrami, often",
+    "4": "Is holding",
+    "7": "Close, as a deal",
+    "8": "Just okay",
+    "9": "1968 single about an overstretched mother",
+    "12": "New Year's ___",
+    "13": "66, famously",
+    "14": "Fiddle (with)",
+    "15": "Family-business heir, perhaps",
+    "16": "1965 ballad about troubles that once seemed far away",
+    "21": "Element with the symbol Sn",
+    "22": "Female deer",
+    "24": "Hot room at a spa",
+    "26": "Excavated",
+    "27": "1963 song promising to write home every day",
+    "30": "___ Fiction (1994 film)",
+    "31": "Improvise, with \"it\"",
+    "32": "Attempt",
+    "33": "Pester"
+   },
+   "down": {
+    "1": "Overnight flight",
+    "2": "Cry of joy",
+    "3": "Shade tree",
+    "4": "Nudge in the right direction",
+    "5": "Princess in the British royal family",
+    "6": "Main body?",
+    "7": "Crinkly cabbage variety",
+    "8": "Start up",
+    "9": "Allow",
+    "10": "Weapons stockpile",
+    "11": "Entry point",
+    "17": "Campaign platform",
+    "18": "Wee",
+    "19": "Tacking on",
+    "20": "Youthful",
+    "23": "Omelet base",
+    "24": "Run words together",
+    "25": "Partner",
+    "27": "Suitable",
+    "28": "Admit to, as a mistake",
+    "29": "Through"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-68",
+  "title": "Open Air",
+  "author": "Puzzler",
+  "date": "2026-12-29",
+  "grid": [
+   "#HACK",
+   "CABIN",
+   "OZONE",
+   "DEUCE",
+   "ALTO#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on a 2-block TL/BR shape. Mixed clues with a couple of question-mark entries. Medium."
+  },
+  "addedDate": "2026-12-08",
+  "clues": {
+   "across": {
+    "1": "Chop roughly",
+    "5": "Rustic woods retreat",
+    "6": "Protective atmospheric layer",
+    "7": "40-40, in tennis",
+    "8": "Voice between tenor and soprano"
+   },
+   "down": {
+    "1": "Light-brown eye color",
+    "2": "On the subject of",
+    "3": "Spanish for five",
+    "4": "Leg joint",
+    "5": "Musical ending"
+   }
+  }
  }
 ];
