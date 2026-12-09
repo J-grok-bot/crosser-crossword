@@ -9806,5 +9806,121 @@ const PUZZLES=[
     "5": "Musical ending"
    }
   }
+ },
+ {
+  "id": "puzzler-11-39",
+  "title": "Mind Your P's",
+  "author": "Puzzler",
+  "date": "2026-12-19",
+  "grid": [
+   "SAW##REF###",
+   "ALE#DELL###",
+   "PAPERPLANE#",
+   "#STAY#EPOXY",
+   "###SUN##TEE",
+   "PASTPERFECT",
+   "ATE##WEE###",
+   "NOLTE#DEPP#",
+   "#PLAYPOSSUM",
+   "###BROS#SPA",
+   "###SET##TAG"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "medium",
+   "themeType": "alliteration (both words of each theme answer start with the same letter, as the title hints)",
+   "clueStyle": "wordplay-heavy",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Themed 11x11 on a shipped 10/11/10 block pattern; three symmetric theme answers, title unlock (no revealer). New mechanism (alliteration) per diversity rule; full-size mechanism differs from the last two (category, themeless). Medium; wordplay-heavy clues (about a quarter with '?') to vary the recent mixed/trivia run. Ratings brief: avoided obscure fill and crosswordese; short fill held to common dictionary words where possible."
+  },
+  "addedDate": "2026-12-09",
+  "clues": {
+   "across": {
+    "1": "Proverb that's also a tool?",
+    "4": "Whistle-blower at a game?",
+    "7": "Brew that might be pale",
+    "8": "Where the farmer is, in a children's song",
+    "9": "Classroom aircraft made with a few folds",
+    "13": "'Don't go anywhere,' to a dog",
+    "14": "Two-part glue",
+    "16": "Star that's close to home?",
+    "18": "It's set up for a drive?",
+    "19": "'Had gone,' grammatically speaking",
+    "24": "Put away, as leftovers?",
+    "25": "Like the hours just after midnight",
+    "26": "Nick of '48 Hrs.'",
+    "29": "Johnny of 'Edward Scissorhands'",
+    "32": "Feign death, as a cornered critter might",
+    "35": "Super Mario ___.",
+    "36": "Where mud is a selling point?",
+    "37": "'Ready, ___, go!'",
+    "38": "Playground game where someone's always 'it'"
+   },
+   "down": {
+    "1": "Maple tree output",
+    "2": "'Sadly ...'",
+    "3": "Shed some tears",
+    "4": "One of ten in a set, maybe",
+    "5": "Fashion magazine with a French name",
+    "6": "Big to-do, or what a gull's wings do",
+    "8": "Run out, as a well",
+    "10": "Right, on a map",
+    "11": "C or D, but not a grade?",
+    "12": "C-suite type, for short",
+    "15": "However",
+    "17": "Fresh out of the box",
+    "19": "Give two thumbs down?",
+    "20": "Resting on the summit of",
+    "21": "Pitch perfectly?",
+    "22": "Second tries",
+    "23": "Charges for service",
+    "27": "Browser row that tends to multiply?",
+    "28": "Jane who married Mr. Rochester",
+    "30": "'Hey, over here!'",
+    "31": "Stage between larva and adult",
+    "33": "Where the chips land?",
+    "34": "Newsstand buy, briefly"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-69",
+  "title": "Fine Print",
+  "author": "Puzzler",
+  "date": "2026-12-30",
+  "grid": [
+   "##BUT",
+   "#HIGH",
+   "TABLE",
+   "OILY#",
+   "ORE##"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "hard",
+   "themeType": "themeless",
+   "clueStyle": "misdirection",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on a shipped staircase shape (different from the previous mini's shape). Hard with misdirection clues to vary the recent run of medium/mixed minis. Ratings brief: no crosswordese, abbreviations or proper names in the fill."
+  },
+  "addedDate": "2026-12-09",
+  "clues": {
+   "across": {
+    "1": "Objection opener",
+    "4": "Like a kite on a good day",
+    "5": "Postpone, in parliamentary procedure",
+    "6": "Slick, in more ways than one",
+    "7": "Vein contents"
+   },
+   "down": {
+    "1": "Definitive guide for a hobbyist",
+    "2": "Like a duckling before its glow-up",
+    "3": "Word that starts many a band name",
+    "4": "It may be split or parted",
+    "5": "'That's ___ much information!'"
+   }
+  }
  }
 ];
