@@ -9922,5 +9922,121 @@ const PUZZLES=[
     "5": "'That's ___ much information!'"
    }
   }
+ },
+ {
+  "id": "puzzler-11-40",
+  "title": "Talking Shop",
+  "author": "Puzzler",
+  "date": "2026-12-20",
+  "grid": [
+   "EGG##ELM###",
+   "CRY#FREES##",
+   "HAMMERITOUT",
+   "ONSET###BRO",
+   "###TAP#CENT",
+   "#IMALLEARS#",
+   "SOUL#YIN###",
+   "ITS###GOOSE",
+   "RAISETHEBAR",
+   "##CARET#EGO",
+   "###CAN##YES"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "easy",
+   "themeType": "literal trade talk (familiar phrases reinterpreted as something a worker would say about the job, as the title hints)",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Fallback 11x11 (the planned 15x15 did not fill cleanly in one build plus one refill). Three symmetric theme answers on an 11/9/11 shipped pattern (not the shape of either recent full-size), title unlock, no revealer. New mechanism per diversity rule; differs from the last two full-size mechanisms (alliteration, category). Easy, to vary the recent medium/hard run; about a fifth of clues use '?'. Ratings brief: avoided obscure fill and crosswordese; non-theme fill is all common dictionary words, CWL 70+. One hand-checked shared-chunk warning: two unrelated words that merely rhyme (no shared root)."
+  },
+  "addedDate": "2026-12-10",
+  "clues": {
+   "across": {
+    "1": "Over-easy order",
+    "4": "Tree hiding in 'helmet'",
+    "7": "Battle ___",
+    "8": "Lets loose",
+    "10": "Blacksmith's plan for settling the details?",
+    "14": "Beginning, as of symptoms",
+    "15": "Buddy, in surfer slang",
+    "16": "Light knock on the door",
+    "18": "Hundredth of a dollar",
+    "19": "Corn farmer's way of saying 'Go on, tell me more'?",
+    "22": "Motown genre",
+    "23": "Half of a famous black-and-white symbol",
+    "24": "'___ about time!'",
+    "25": "Bird that honks in a V",
+    "29": "High-jump coach's plan for the next practice?",
+    "33": "Proofreader's insertion mark",
+    "34": "Thing that's often inflated?",
+    "35": "Recycling bin item",
+    "36": "'Sure thing!'"
+   },
+   "down": {
+    "1": "Repeat performance from a canyon wall?",
+    "2": "Nana, across the pond",
+    "3": "Places where people pick things up just to put them down?",
+    "4": "Flub it",
+    "5": "Necklace of orchids, maybe",
+    "6": "Came face-to-face with",
+    "8": "___ position (curled-up sleeping pose)",
+    "9": "Clear-headed",
+    "11": "Iron or tin",
+    "12": "Coffee servers at a church social",
+    "13": "Little one who's often underfoot?",
+    "17": "Thickness unit for yarn or tissue",
+    "18": "Boat with paddles, not oars",
+    "19": "Ninth letter of the Greek alphabet",
+    "20": "Playlist contents",
+    "21": "Number of legs on a spider",
+    "22": "'Yes, ___!' (cadet's reply)",
+    "26": "Do as told",
+    "27": "Gray-green herb",
+    "28": "Greek god of love",
+    "30": "Ink holder in a squid",
+    "31": "The Victorian ___",
+    "32": "Perfect score in gymnastics, once"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-70",
+  "title": "Clean Getaway",
+  "author": "Puzzler",
+  "date": "2026-12-31",
+  "grid": [
+   "#ARC#",
+   "STEAL",
+   "PLACE",
+   "YACHT",
+   "#SHE#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "wordplay-heavy",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on a shipped four-block shape (different from the last two minis' shapes). Easy with wordplay-heavy clues (about 40% '?') to vary the recent medium/mixed run and follow the hard/misdirection mini-69. Ratings brief: no crosswordese, abbreviations or proper names in the fill; every entry a common dictionary word."
+  },
+  "addedDate": "2026-12-10",
+  "clues": {
+   "across": {
+    "1": "Story's shape, from setup to payoff",
+    "4": "Bargain so good it's practically a crime?",
+    "6": "Win, ___ or show",
+    "7": "Kind of rock that's smooth sailing?",
+    "8": "'___ sells seashells...' (tongue twister start)"
+   },
+   "down": {
+    "1": "Road-trip book that's all over the map?",
+    "2": "Stretch for the top shelf",
+    "3": "Hidden stash, or a browser's stored data",
+    "4": "Mole, in some circles?",
+    "5": "'___ me think...'"
+   }
+  }
  }
 ];
