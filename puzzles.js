@@ -10038,5 +10038,119 @@ const PUZZLES=[
     "5": "'___ me think...'"
    }
   }
+ },
+ {
+  "id": "puzzler-11-41",
+  "title": "Second Opinion",
+  "author": "Puzzler",
+  "date": "2026-12-21",
+  "grid": [
+   "#FOES#ART##",
+   "#AURA#FOR##",
+   "#TRAUMATIC#",
+   "####CAR#BEE",
+   "WAIVER#HULA",
+   "ASSESSMENTS",
+   "SPOT#HERESY",
+   "PET#BAR####",
+   "#NOVELISTS#",
+   "##PIN#THOU#",
+   "##EAT#SEEM#"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "hard",
+   "themeType": "themeless",
+   "clueStyle": "misdirection",
+   "source": "original",
+   "wordCount": 40,
+   "notes": "Themeless 11x11, two-row-long open shape (not the 10/11/10 family of the last full-size). Hard, misdirection-leaning clues with a few '?' clues. 40 words. Brief items addressed: 'obscure fill' tag (raised frequency cutoff, clean-3 whitelist, no crosswordese/abbreviations/name crutches); diversity (themeless after alliteration and literal full-sizes; difficulty and clue style differ from the last full-size). Fresh fill: 2 repeated 4+ answers, no repeated 5+."
+  },
+  "addedDate": "2026-12-11",
+  "clues": {
+   "across": {
+    "1": "Sworn enemies",
+    "5": "It may be drawn or hung",
+    "8": "Vibe someone gives off",
+    "9": "In favor of",
+    "10": "Deeply distressing",
+    "13": "Ride that might get totaled?",
+    "14": "Buzzing pollinator",
+    "16": "Form signed before skydiving, perhaps",
+    "20": "Dance done in a grass skirt",
+    "21": "Evaluations",
+    "23": "Notice, or a stain",
+    "24": "Doctrine-defying belief",
+    "25": "Stroke gently",
+    "26": "Hurdle for a law grad?",
+    "27": "People who turn chapters into careers?",
+    "32": "Wrestling win",
+    "33": "Old-fashioned \"you\"",
+    "34": "Grab a bite",
+    "35": "Come across as"
+   },
+   "down": {
+    "1": "Like a bulging wallet",
+    "2": "Belonging to the speakers",
+    "3": "Disco ___",
+    "4": "Pesto and marinara, e.g.",
+    "5": "From a great distance",
+    "6": "Nonsense, to a Brit",
+    "7": "Roman official, or a newspaper name",
+    "11": "Parade leader, or a frontier lawman",
+    "12": "Boston NBA team, familiarly",
+    "15": "Like falling off a log",
+    "16": "Insect with a narrow waist",
+    "17": "Colorado ski town, or a quaking tree",
+    "18": "Carbon-14, for one",
+    "19": "Check thoroughly, as a candidate",
+    "20": "Not him",
+    "22": "Deserves",
+    "26": "Not straight",
+    "28": "Going through, on an itinerary",
+    "29": "\"___ Loves You\" (Beatles hit)",
+    "30": "Ballet dancer's point of contact",
+    "31": "Bottom line on a bill?"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-71",
+  "title": "Tuned In",
+  "author": "Puzzler",
+  "date": "2027-01-01",
+  "grid": [
+   "ASPS#",
+   "ITEM#",
+   "RADIO",
+   "#FALL",
+   "#FLED"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "hard",
+   "themeType": "themeless",
+   "clueStyle": "trivia",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on a shipped four-block stair shape (different from the last two minis' shapes). Hard, trivia-leaning clues with one '?' to vary the recent medium/mixed run and follow easy/wordplay-heavy mini-70. Ratings brief (obscure fill): no crosswordese, abbreviations or proper names in the fill; every entry a common dictionary word."
+  },
+  "addedDate": "2026-12-11",
+  "clues": {
+   "across": {
+    "1": "Snakes Indy calls 'very dangerous' just before telling a friend to go first",
+    "5": "Each line on a packing list",
+    "6": "Medium that carried the 1938 'War of the Worlds' panic",
+    "8": "Trip that may end in a cast?",
+    "9": "Bolted, as Napoleon did from Elba in 1815"
+   },
+   "down": {
+    "1": "___ Jordan (Nike line launched in the mid-1980s)",
+    "2": "Gandalf's walking aid, or an office's headcount",
+    "3": "A grand piano usually has three of these",
+    "4": "Leonardo's most famous sitter is known for a slight one",
+    "7": "'___ Yeller' (1957 Disney tearjerker)"
+   }
+  }
  }
 ];
