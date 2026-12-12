@@ -10152,5 +10152,121 @@ const PUZZLES=[
     "7": "'___ Yeller' (1957 Disney tearjerker)"
    }
   }
+ },
+ {
+  "id": "puzzler-11-42",
+  "title": "Under the Skin",
+  "author": "Puzzler",
+  "date": "2026-12-22",
+  "grid": [
+   "##SAYS##MAP",
+   "##CIAO#TOGA",
+   "CHARMSCHOOL",
+   "HUMS##URN##",
+   "IMP##BEE###",
+   "#PIANOSEAT#",
+   "###LUG##VIA",
+   "##NIL##TEND",
+   "THEELEMENTS",
+   "EARN#BANG##",
+   "ADD##BYTE##"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "medium",
+   "themeType": "hidden-word",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Hidden-word theme: three symmetric long entries each conceal a related word straddling a word break; the title is the unlock. New mechanism versus the last two full-sizes (alliteration, literal) and themeless 11-41. Medium, mixed clues with five '?' entries. Ratings brief (obscure fill): common words only, no proper names in the fill."
+  },
+  "addedDate": "2026-12-12",
+  "clues": {
+   "across": {
+    "1": "Puts into words",
+    "5": "Thing that never refolds the right way?",
+    "8": "Goodbye heard in Rome",
+    "9": "Costume for a certain frat party?",
+    "10": "Place to polish one's poise and etiquette",
+    "13": "Fakes the words, say?",
+    "14": "Coffee server at a big meeting",
+    "15": "Little mischief-maker",
+    "16": "Hive worker",
+    "17": "Bench in front of the keys",
+    "22": "Haul with effort",
+    "23": "Using as a route",
+    "25": "Zero, on a soccer scoreboard",
+    "26": "Look after, as a garden",
+    "27": "What hardy hikers brave",
+    "31": "Make, as a salary",
+    "32": "Fireworks sound",
+    "33": "Do some summing",
+    "34": "Eight bits"
+   },
+   "down": {
+    "1": "Shrimp dish often swimming in garlic butter",
+    "2": "Pretentious manner, as some put on",
+    "3": "Orange-fleshed tuber",
+    "4": "Morse code call for help",
+    "5": "It goes through phases",
+    "6": "Gone by",
+    "7": "Chum",
+    "9": "Number of little pigs",
+    "10": "Letter between phi and psi",
+    "11": "Feature of a dromedary",
+    "12": "Pool sticks",
+    "16": "Peaty wetland",
+    "18": "Visitor from another planet",
+    "19": "Legally void",
+    "20": "Get back at someone for",
+    "21": "Shade on a car window?",
+    "24": "Pop-ups, often",
+    "25": "Brainy type, stereotypically",
+    "26": "Campsite shelter",
+    "27": "Afternoon brew",
+    "28": "Owned",
+    "29": "Flow's opposite",
+    "30": "Month for Mother's Day in the U.S."
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-72",
+  "title": "Plain Spoken",
+  "author": "Puzzler",
+  "date": "2027-01-02",
+  "grid": [
+   "#BAND",
+   "MAFIA",
+   "UTTER",
+   "CHECK",
+   "HERE#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "straight",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on the most-shipped two-corner-block shape (not mini-71's stair or its mirror, not mini-70's shape). Medium difficulty with straight, definition-first clues and one '?' to vary from hard/trivia mini-71 and easy/wordplay mini-70. Ratings brief (obscure fill): no crosswordese, abbreviations or proper names; every entry a common word, all fresh except one 4-letter repeat."
+  },
+  "addedDate": "2026-12-12",
+  "clues": {
+   "across": {
+    "1": "Ring that might be found on a finger?",
+    "5": "Organized crime syndicate",
+    "6": "Say out loud",
+    "7": "Bill presented at the end of a meal",
+    "8": "At this very spot"
+   },
+   "down": {
+    "1": "Take a long soak",
+    "2": "Following in time",
+    "3": "Brother's or sister's daughter",
+    "4": "Lacking light",
+    "5": "A great deal"
+   }
+  }
  }
 ];

@@ -9905,5 +9905,118 @@
    "OLD": "'___ Yeller' (1957 Disney tearjerker)"
   },
   "addedDate": "2026-12-11"
+ },
+ {
+  "id": "puzzler-11-42",
+  "title": "Under the Skin",
+  "author": "Puzzler",
+  "date": "2026-12-22",
+  "grid": [
+   "##SAYS##MAP",
+   "##CIAO#TOGA",
+   "CHARMSCHOOL",
+   "HUMS##URN##",
+   "IMP##BEE###",
+   "#PIANOSEAT#",
+   "###LUG##VIA",
+   "##NIL##TEND",
+   "THEELEMENTS",
+   "EARN#BANG##",
+   "ADD##BYTE##"
+  ],
+  "phrases": [
+   "PIANOSEAT",
+   "THEELEMENTS"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "medium",
+   "themeType": "hidden-word",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Hidden-word theme: three symmetric long entries each conceal a related word straddling a word break; the title is the unlock. New mechanism versus the last two full-sizes (alliteration, literal) and themeless 11-41. Medium, mixed clues with five '?' entries. Ratings brief (obscure fill): common words only, no proper names in the fill."
+  },
+  "clues": {
+   "SAYS": "Puts into words",
+   "MAP": "Thing that never refolds the right way?",
+   "CIAO": "Goodbye heard in Rome",
+   "TOGA": "Costume for a certain frat party?",
+   "CHARMSCHOOL": "Place to polish one's poise and etiquette",
+   "HUMS": "Fakes the words, say?",
+   "URN": "Coffee server at a big meeting",
+   "IMP": "Little mischief-maker",
+   "BEE": "Hive worker",
+   "PIANOSEAT": "Bench in front of the keys",
+   "LUG": "Haul with effort",
+   "VIA": "Using as a route",
+   "NIL": "Zero, on a soccer scoreboard",
+   "TEND": "Look after, as a garden",
+   "THEELEMENTS": "What hardy hikers brave",
+   "EARN": "Make, as a salary",
+   "BANG": "Fireworks sound",
+   "ADD": "Do some summing",
+   "BYTE": "Eight bits",
+   "CHI": "Letter between phi and psi",
+   "TEA": "Afternoon brew",
+   "HUMP": "Feature of a dromedary",
+   "HAD": "Owned",
+   "SCAMPI": "Shrimp dish often swimming in garlic butter",
+   "NERD": "Brainy type, stereotypically",
+   "AIRS": "Pretentious manner, as some put on",
+   "ALIEN": "Visitor from another planet",
+   "YAM": "Orange-fleshed tuber",
+   "NULL": "Legally void",
+   "SOS": "Morse code call for help",
+   "BOG": "Peaty wetland",
+   "EBB": "Flow's opposite",
+   "CUES": "Pool sticks",
+   "MAY": "Month for Mother's Day in the U.S.",
+   "THREE": "Number of little pigs",
+   "TENT": "Campsite shelter",
+   "MOON": "It goes through phases",
+   "AVENGE": "Get back at someone for",
+   "AGO": "Gone by",
+   "TINT": "Shade on a car window?",
+   "PAL": "Chum",
+   "ADS": "Pop-ups, often"
+  },
+  "addedDate": "2026-12-12"
+ },
+ {
+  "id": "puzzler-mini-72",
+  "title": "Plain Spoken",
+  "author": "Puzzler",
+  "date": "2027-01-02",
+  "grid": [
+   "#BAND",
+   "MAFIA",
+   "UTTER",
+   "CHECK",
+   "HERE#"
+  ],
+  "phrases": [],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "straight",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on the most-shipped two-corner-block shape (not mini-71's stair or its mirror, not mini-70's shape). Medium difficulty with straight, definition-first clues and one '?' to vary from hard/trivia mini-71 and easy/wordplay mini-70. Ratings brief (obscure fill): no crosswordese, abbreviations or proper names; every entry a common word, all fresh except one 4-letter repeat."
+  },
+  "clues": {
+   "BAND": "Ring that might be found on a finger?",
+   "MAFIA": "Organized crime syndicate",
+   "UTTER": "Say out loud",
+   "CHECK": "Bill presented at the end of a meal",
+   "HERE": "At this very spot",
+   "MUCH": "A great deal",
+   "BATHE": "Take a long soak",
+   "AFTER": "Following in time",
+   "NIECE": "Brother's or sister's daughter",
+   "DARK": "Lacking light"
+  },
+  "addedDate": "2026-12-12"
  }
 ]
