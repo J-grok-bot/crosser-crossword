@@ -10268,5 +10268,121 @@ const PUZZLES=[
     "5": "A great deal"
    }
   }
+ },
+ {
+  "id": "puzzler-11-43",
+  "title": "Open Floor",
+  "author": "Puzzler",
+  "date": "2026-12-23",
+  "grid": [
+   "ADS##BEES##",
+   "TOP#VIRAL##",
+   "EGALITARIAN",
+   "##NOT###DUE",
+   "###GAP#SENT",
+   "#BIOLOGIST#",
+   "TONS#PAR###",
+   "HIS###TEN##",
+   "ELECTRONICS",
+   "##CHEER#CUP",
+   "##TIED##KEY"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "wordplay-heavy",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Themeless 11x11 on a shipped-family pattern (not 11-41's or 11-42's shape). Easy with wordplay-heavy clues to follow hard/misdirection 11-41 and medium/mixed 11-42. Ratings brief (obscure fill): common words only, no proper names, crosswordese or abbreviations in the fill."
+  },
+  "addedDate": "2026-12-13",
+  "clues": {
+   "across": {
+    "1": "Spots before your eyes on TV?",
+    "4": "Busy workers with a sweet setup?",
+    "8": "Highest point",
+    "9": "Like a video everyone's sharing",
+    "10": "Believing everybody deserves an equal share",
+    "14": "Word that flips a statement",
+    "15": "Owed, as rent",
+    "16": "Missing space",
+    "18": "Hit the button on, as an email",
+    "19": "Scientist with a lot of cells to study?",
+    "22": "Loads and loads",
+    "23": "Score a golfer is happy to make",
+    "24": "Half of a matching towel set?",
+    "25": "Perfect score for a diver",
+    "27": "Store department full of gadgets",
+    "33": "What a crowd does after a goal",
+    "34": "Trophy that's basically a fancy mug?",
+    "35": "Knotted, or even on the scoreboard",
+    "36": "Piano part or door opener"
+   },
+   "down": {
+    "1": "Polished off",
+    "2": "Pet that plays fetch",
+    "3": "Bridge's length",
+    "4": "Small amount, or a comic's routine",
+    "5": "Stretch of time with a defining feature",
+    "6": "Organ with a drum",
+    "7": "Playground fixtures, or pages in a presentation",
+    "9": "Absolutely essential",
+    "11": "Brand symbols",
+    "12": "Mom's sister",
+    "13": "Goalie's backstop",
+    "17": "Soda, in much of the Midwest",
+    "18": "Ambulance wail",
+    "19": "Bring to 212 degrees",
+    "20": "Ant or beetle",
+    "21": "Swamp chomper, for short?",
+    "22": "Article that's definitely definite?",
+    "26": "Small cut while shaving",
+    "28": "22nd letter of the Greek alphabet",
+    "29": "Golf ball's perch",
+    "30": "Ketchup color",
+    "31": "Actor's signal to speak",
+    "32": "Undercover agent"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-73",
+  "title": "Short Fuse",
+  "author": "Puzzler",
+  "date": "2027-01-03",
+  "grid": [
+   "#MET#",
+   "HOARD",
+   "ANGER",
+   "DELAY",
+   "#YET#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "wordplay-heavy",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on the four-corner-block shape (not mini-72's shape). Easy with wordplay-heavy clues and two '?' entries, varying from medium/straight mini-72. Ratings brief (obscure fill): every entry a common word, no repeats of live 4+ letter answers."
+  },
+  "addedDate": "2026-12-13",
+  "clues": {
+   "across": {
+    "1": "Got together?",
+    "4": "Squirrel's winter stash",
+    "6": "What has you seeing red?",
+    "7": "Word nobody wants to see on a departures board",
+    "8": "Up till now"
+   },
+   "down": {
+    "1": "It doesn't grow on trees, they say",
+    "2": "Two under par on a golf hole",
+    "3": "A dog's reward for sitting",
+    "4": "Ate, as breakfast",
+    "5": "Like a desert, or a deadpan sense of humor"
+   }
+  }
  }
 ];
