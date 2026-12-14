@@ -10384,5 +10384,121 @@ const PUZZLES=[
     "5": "Like a desert, or a deadpan sense of humor"
    }
   }
+ },
+ {
+  "id": "puzzler-11-44",
+  "title": "Next in Line",
+  "author": "Puzzler",
+  "date": "2026-12-24",
+  "grid": [
+   "ACT##WHO###",
+   "COO#JAUNT##",
+   "HAMMERHEAD#",
+   "ELBOW###BED",
+   "###TEA#COMA",
+   "INCOLDBLOOD",
+   "REAR#DUO###",
+   "EAT###RURAL",
+   "#TELLASTORY",
+   "##REACT#WIN",
+   "###DYE##SAX"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "medium",
+   "themeType": "ends-with (last words precede a common word)",
+   "clueStyle": "misdirection",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries; the title is the unlock. Theme family differs from the last two full-sizes (hidden-word, themeless). Medium with misdirection clues (about 1 in 5 with '?') to follow easy/wordplay-heavy 11-43. Ratings brief (obscure fill): common words only, no proper names, crosswordese or abbreviations in the fill."
+  },
+  "addedDate": "2026-12-14",
+  "clues": {
+   "across": {
+    "1": "Something you might put on, or clean up",
+    "4": "Hooter's query?",
+    "7": "Talk sweetly, pigeon-style",
+    "8": "Short pleasure trip",
+    "10": "Shark with wide-set eyes",
+    "13": "Nudge one's way through a crowd",
+    "14": "It's made but never built?",
+    "16": "Something steeped in tradition?",
+    "18": "Deep, unresponsive state",
+    "19": "Without a flicker of feeling",
+    "23": "Raise, as kids",
+    "24": "Simon & Garfunkel, e.g.",
+    "25": "Have a bite?",
+    "26": "Like farm country",
+    "30": "Spin a yarn",
+    "34": "Respond",
+    "35": "Bring home the gold",
+    "36": "Change one's colors?",
+    "37": "Coltrane's instrument"
+   },
+   "down": {
+    "1": "Pine (for)",
+    "2": "Stocking stuffer for the naughty",
+    "3": "Pharaoh's final resting place",
+    "4": "Card game that can seem to last forever",
+    "5": "\"Come again?\"",
+    "6": "Solo number",
+    "8": "Crown piece?",
+    "9": "Strictly verboten",
+    "11": "Engine",
+    "12": "Rough recording of a song",
+    "15": "Teller of groan-worthy jokes, stereotypically",
+    "17": "Throw in",
+    "18": "Pull, influence-wise",
+    "19": "Seeing red, say",
+    "20": "Without ice, at the bar",
+    "21": "Provide the spread for a party",
+    "22": "Pop, like a balloon",
+    "27": "Works the oars",
+    "28": "Showstopper at the opera",
+    "29": "Wildcat with tufted ears",
+    "31": "Ran the show?",
+    "32": "Put down",
+    "33": "Serve that can't be returned"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-74",
+  "title": "Rope Trick",
+  "author": "Puzzler",
+  "date": "2027-01-04",
+  "grid": [
+   "##MET",
+   "CLEAR",
+   "LASSO",
+   "ASSET",
+   "WHY##"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "hard",
+   "themeType": "themeless",
+   "clueStyle": "misdirection",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on a two-block corner shape (not mini-73's four-corner shape). Hard, misdirection clues with one '?', varying from easy/wordplay-heavy mini-73. Ratings brief (obscure fill): every entry a common word."
+  },
+  "addedDate": "2026-12-14",
+  "clues": {
+   "across": {
+    "1": "Satisfied, as demands",
+    "4": "Net, as a profit",
+    "6": "Catch with a throw",
+    "7": "Strong suit",
+    "8": "\"Because I said so\" prompter?"
+   },
+   "down": {
+    "1": "Like a teenager's room, stereotypically",
+    "2": "Let up",
+    "3": "Bring (out) for display",
+    "4": "Hammer part",
+    "5": "Tie down, as cargo"
+   }
+  }
  }
 ];

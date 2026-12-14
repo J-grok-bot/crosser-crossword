@@ -10128,5 +10128,118 @@
    "DRY": "Like a desert, or a deadpan sense of humor"
   },
   "addedDate": "2026-12-13"
+ },
+ {
+  "id": "puzzler-11-44",
+  "title": "Next in Line",
+  "author": "Puzzler",
+  "date": "2026-12-24",
+  "grid": [
+   "ACT##WHO###",
+   "COO#JAUNT##",
+   "HAMMERHEAD#",
+   "ELBOW###BED",
+   "###TEA#COMA",
+   "INCOLDBLOOD",
+   "REAR#DUO###",
+   "EAT###RURAL",
+   "#TELLASTORY",
+   "##REACT#WIN",
+   "###DYE##SAX"
+  ],
+  "phrases": [
+   "INCOLDBLOOD",
+   "TELLASTORY"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "medium",
+   "themeType": "ends-with (last words precede a common word)",
+   "clueStyle": "misdirection",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries; the title is the unlock. Theme family differs from the last two full-sizes (hidden-word, themeless). Medium with misdirection clues (about 1 in 5 with '?') to follow easy/wordplay-heavy 11-43. Ratings brief (obscure fill): common words only, no proper names, crosswordese or abbreviations in the fill."
+  },
+  "clues": {
+   "ACT": "Something you might put on, or clean up",
+   "WHO": "Hooter's query?",
+   "COO": "Talk sweetly, pigeon-style",
+   "JAUNT": "Short pleasure trip",
+   "HAMMERHEAD": "Shark with wide-set eyes",
+   "ELBOW": "Nudge one's way through a crowd",
+   "BED": "It's made but never built?",
+   "TEA": "Something steeped in tradition?",
+   "COMA": "Deep, unresponsive state",
+   "INCOLDBLOOD": "Without a flicker of feeling",
+   "REAR": "Raise, as kids",
+   "DUO": "Simon & Garfunkel, e.g.",
+   "EAT": "Have a bite?",
+   "RURAL": "Like farm country",
+   "TELLASTORY": "Spin a yarn",
+   "REACT": "Respond",
+   "WIN": "Bring home the gold",
+   "DYE": "Change one's colors?",
+   "SAX": "Coltrane's instrument",
+   "ACHE": "Pine (for)",
+   "IRE": "Seeing red, say",
+   "COAL": "Stocking stuffer for the naughty",
+   "NEAT": "Without ice, at the bar",
+   "TOMB": "Pharaoh's final resting place",
+   "CATER": "Provide the spread for a party",
+   "MOTOR": "Engine",
+   "LED": "Ran the show?",
+   "JEWEL": "Crown piece?",
+   "LAY": "Put down",
+   "WAR": "Card game that can seem to last forever",
+   "ADD": "Throw in",
+   "ACE": "Serve that can't be returned",
+   "HUH": "\"Come again?\"",
+   "BURST": "Pop, like a balloon",
+   "ONE": "Solo number",
+   "CLOUT": "Pull, influence-wise",
+   "TABOO": "Strictly verboten",
+   "ROWS": "Works the oars",
+   "DEMO": "Rough recording of a song",
+   "ARIA": "Showstopper at the opera",
+   "DAD": "Teller of groan-worthy jokes, stereotypically",
+   "LYNX": "Wildcat with tufted ears"
+  },
+  "addedDate": "2026-12-14"
+ },
+ {
+  "id": "puzzler-mini-74",
+  "title": "Rope Trick",
+  "author": "Puzzler",
+  "date": "2027-01-04",
+  "grid": [
+   "##MET",
+   "CLEAR",
+   "LASSO",
+   "ASSET",
+   "WHY##"
+  ],
+  "phrases": [],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "hard",
+   "themeType": "themeless",
+   "clueStyle": "misdirection",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on a two-block corner shape (not mini-73's four-corner shape). Hard, misdirection clues with one '?', varying from easy/wordplay-heavy mini-73. Ratings brief (obscure fill): every entry a common word."
+  },
+  "clues": {
+   "MET": "Satisfied, as demands",
+   "CLEAR": "Net, as a profit",
+   "LASSO": "Catch with a throw",
+   "ASSET": "Strong suit",
+   "WHY": "\"Because I said so\" prompter?",
+   "CLAW": "Hammer part",
+   "LASH": "Tie down, as cargo",
+   "MESSY": "Like a teenager's room, stereotypically",
+   "EASE": "Let up",
+   "TROT": "Bring (out) for display"
+  },
+  "addedDate": "2026-12-14"
  }
 ]
