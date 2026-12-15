@@ -10500,5 +10500,121 @@ const PUZZLES=[
     "5": "Tie down, as cargo"
    }
   }
+ },
+ {
+  "id": "puzzler-11-45",
+  "title": "Just Asking",
+  "author": "Puzzler",
+  "date": "2026-12-25",
+  "grid": [
+   "SUM##HIS###",
+   "AGE#TANKS##",
+   "WHOSASKING#",
+   "##WEB##PART",
+   "###ALPS#RAW",
+   "WHERESWALDO",
+   "OUR#DIED###",
+   "WERE##ADS##",
+   "#SOWHATSNEW",
+   "##REINS#ARE",
+   "###SPY##PAT"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "hard",
+   "themeType": "phrase form (each theme answer is a familiar spoken question, as the title hints)",
+   "clueStyle": "trivia",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries, each opening with a different question word; the title is the unlock. Mechanism differs from the last two full-sizes (themeless, word-chain). Hard with trivia-leaning clues plus some '?' wordplay, after medium/misdirection 11-44. Ratings brief (obscure fill): no crosswordese, partials or obscure abbreviations; common words only."
+  },
+  "addedDate": "2026-12-15",
+  "clues": {
+   "across": {
+    "1": "What an abacus helps you find",
+    "4": "Possessive that's often paired with 'hers' on linens",
+    "7": "Something you're told to act?",
+    "8": "Shermans and Abrams, for two",
+    "10": "Wary reply to 'Is the owner around?'",
+    "13": "E. B. White's 'Charlotte's ___'",
+    "14": "Role in a Broadway revival",
+    "16": "Range Hannibal famously crossed with elephants",
+    "19": "Like a deal nobody wants?",
+    "20": "Question posed by Martin Handford's crowded picture books",
+    "24": "'___ Gang' (Hal Roach short-film series)",
+    "25": "Fell flat, as a joke on stage",
+    "26": "'The Way We ___' (1973 Streisand/Redford film)",
+    "28": "Things a streaming upgrade may remove",
+    "30": "Catch-up query often met with 'Same old, same old'",
+    "35": "Things a jockey holds",
+    "36": "'Where ___ my keys?'",
+    "37": "Kim Philby, for one",
+    "38": "Gentle tap on the back"
+   },
+   "down": {
+    "1": "'Haste makes waste,' for one",
+    "2": "Monday-morning grunt",
+    "3": "Tabby's remark",
+    "4": "Holds onto",
+    "5": "Squid's getaway cloud",
+    "6": "Jump rope, in a way",
+    "8": "Put off, as a motion",
+    "9": "Traffic tangle",
+    "11": "Cook fast over a very hot skillet",
+    "12": "Tassel turner, for short",
+    "15": "Number of bits in a quarter?",
+    "17": "Greek letter shaped like a trident",
+    "18": "Comfy gym pants, informally",
+    "20": "Three-letter palindrome of amazement",
+    "21": "Pantone offerings",
+    "22": "E in a box score",
+    "23": "Chimes in with",
+    "27": "Dolly the cloned sheep and her kind",
+    "29": "Cinch",
+    "31": "Joint in a total arthroplasty, often",
+    "32": "Whichever you like",
+    "33": "Pitching stat a closer wants low",
+    "34": "Behind the ears, for a greenhorn?"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-75",
+  "title": "Sheep Thrills",
+  "author": "Puzzler",
+  "date": "2027-01-05",
+  "grid": [
+   "#ARC#",
+   "WOULD",
+   "ARMOR",
+   "STONY",
+   "#ARE#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "trivia",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on the four-corner-block shape (not mini-74's shape). Medium, trivia-leaning clues (books, music, science) with one '?', varying from hard/misdirection mini-74. Ratings brief (obscure fill): every entry a common word."
+  },
+  "addedDate": "2026-12-15",
+  "clues": {
+   "across": {
+    "1": "Rainbow's shape",
+    "4": "\"I ___ prefer not to,\" says Melville's Bartleby",
+    "6": "Plate set worn by a jousting knight",
+    "7": "Like the faces on Mount Rushmore?",
+    "8": "\"We ___ the Champions\" (Queen anthem)"
+   },
+   "down": {
+    "1": "The body's largest artery",
+    "2": "Tidbit heard through the grapevine",
+    "3": "Dolly the sheep, famously",
+    "4": "\"It ___ the best of times...\" (Dickens opener)",
+    "5": "Like the Atacama Desert"
+   }
+  }
  }
 ];
