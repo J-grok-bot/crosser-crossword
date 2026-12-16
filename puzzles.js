@@ -10616,5 +10616,121 @@ const PUZZLES=[
     "5": "Like the Atacama Desert"
    }
   }
+ },
+ {
+  "id": "puzzler-11-47",
+  "title": "At Odds With Itself",
+  "author": "Puzzler",
+  "date": "2026-12-27",
+  "grid": [
+   "IFS##ITS###",
+   "MOP##CHIC##",
+   "PRETTYUGLY#",
+   "##DUO#SHOOK",
+   "###FRO##SKI",
+   "BITTERSWEET",
+   "IRE##EYE###",
+   "BIRDS#NAG##",
+   "#SMALLCROWD",
+   "##SLAY##SEA",
+   "###EWE##HEY"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "medium",
+   "themeType": "oxymorons (each theme answer is a familiar self-contradicting phrase or word, as the title hints)",
+   "clueStyle": "wordplay-heavy",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries, each a familiar self-contradicting expression; the title is the unlock. Mechanism is new to the archive and differs from the last two full-sizes (spoken questions, comparison phrases). Medium with wordplay-heavy clues (about a fifth with '?'), after easy/mixed 11-46. Ratings brief (obscure fill): no crosswordese, partials, abbreviations or obscure names; every fill entry scores 50+ on the Crossword Nexus list."
+  },
+  "addedDate": "2026-12-16",
+  "clues": {
+   "across": {
+    "1": "What-___ (hypothetical scenarios)",
+    "4": "Possessive that never takes an apostrophe",
+    "7": "Head of hair that's a real handful?",
+    "8": "Runway-ready",
+    "10": "Fairly unattractive, oddly enough",
+    "14": "Batman and Robin, e.g.",
+    "15": "Rattled, in slang",
+    "17": "'To' follower in a back-and-forth phrase",
+    "19": "Go downhill, happily?",
+    "20": "Like a farewell that's both happy and sad",
+    "25": "Hot temper",
+    "26": "Potato part that can't see?",
+    "27": "Early risers that get the worm?",
+    "30": "Swaybacked horse",
+    "32": "Modest turnout that's still, somehow, a throng",
+    "36": "Kill it, in Gen Z praise",
+    "37": "Setting for 'The Old Man and the ___'",
+    "38": "Ram's mate",
+    "39": "'___ there, stranger!'"
+   },
+   "down": {
+    "1": "Pint-sized prankster",
+    "2": "Pro",
+    "3": "Got a ticket, maybe?",
+    "4": "Hardly a warm welcome?",
+    "5": "Therefore",
+    "6": "Sound of relief or resignation",
+    "9": "Shut",
+    "11": "Cowlick, e.g.",
+    "12": "Ripped",
+    "13": "Oxen's harness",
+    "16": "First-aid ___",
+    "18": "Rock worth mining",
+    "20": "Lobster-dinner accessory",
+    "21": "Flower named for a Greek rainbow goddess",
+    "22": "Things accepted without being read, typically?",
+    "23": "Lip-___ (mouth along)",
+    "24": "Have on",
+    "28": "Chip's chipmunk pal",
+    "29": "Picnic side made from shredded cabbage",
+    "31": "Mild exclamation of surprise",
+    "33": "Drain cleaner chemical",
+    "34": "Teeny",
+    "35": "What 'carpe' seizes?"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-76",
+  "title": "Smooth Sailing",
+  "author": "Puzzler",
+  "date": "2027-01-06",
+  "grid": [
+   "##SHE",
+   "SEWED",
+   "AVOID",
+   "FERRY",
+   "END##"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "straight",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on a two-block corner shape (not mini-75's four-corner shape). Easy, straight definitional clues with one '?', varying from medium/trivia mini-75. Ratings brief (obscure fill): every entry a common word."
+  },
+  "addedDate": "2026-12-16",
+  "clues": {
+   "across": {
+    "1": "Her, as a subject",
+    "4": "Stitched",
+    "6": "Steer clear of",
+    "7": "Boat that carries cars across a bay",
+    "8": "Finish"
+   },
+   "down": {
+    "1": "Fencer's weapon",
+    "2": "One in line for a throne",
+    "3": "Small whirlpool",
+    "4": "Where valuables go, or what a sliding runner hopes to be?",
+    "5": "Divisible by two"
+   }
+  }
  }
 ];

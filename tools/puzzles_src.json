@@ -10355,5 +10355,118 @@
    "DRY": "Like the Atacama Desert"
   },
   "addedDate": "2026-12-15"
+ },
+ {
+  "id": "puzzler-11-47",
+  "title": "At Odds With Itself",
+  "author": "Puzzler",
+  "date": "2026-12-27",
+  "grid": [
+   "IFS##ITS###",
+   "MOP##CHIC##",
+   "PRETTYUGLY#",
+   "##DUO#SHOOK",
+   "###FRO##SKI",
+   "BITTERSWEET",
+   "IRE##EYE###",
+   "BIRDS#NAG##",
+   "#SMALLCROWD",
+   "##SLAY##SEA",
+   "###EWE##HEY"
+  ],
+  "phrases": [
+   "PRETTYUGLY",
+   "SMALLCROWD"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "medium",
+   "themeType": "oxymorons (each theme answer is a familiar self-contradicting phrase or word, as the title hints)",
+   "clueStyle": "wordplay-heavy",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries, each a familiar self-contradicting expression; the title is the unlock. Mechanism is new to the archive and differs from the last two full-sizes (spoken questions, comparison phrases). Medium with wordplay-heavy clues (about a fifth with '?'), after easy/mixed 11-46. Ratings brief (obscure fill): no crosswordese, partials, abbreviations or obscure names; every fill entry scores 50+ on the Crossword Nexus list."
+  },
+  "clues": {
+   "IFS": "What-___ (hypothetical scenarios)",
+   "ITS": "Possessive that never takes an apostrophe",
+   "MOP": "Head of hair that's a real handful?",
+   "CHIC": "Runway-ready",
+   "PRETTYUGLY": "Fairly unattractive, oddly enough",
+   "DUO": "Batman and Robin, e.g.",
+   "SHOOK": "Rattled, in slang",
+   "FRO": "'To' follower in a back-and-forth phrase",
+   "SKI": "Go downhill, happily?",
+   "BITTERSWEET": "Like a farewell that's both happy and sad",
+   "IRE": "Hot temper",
+   "EYE": "Potato part that can't see?",
+   "BIRDS": "Early risers that get the worm?",
+   "NAG": "Swaybacked horse",
+   "SMALLCROWD": "Modest turnout that's still, somehow, a throng",
+   "SLAY": "Kill it, in Gen Z praise",
+   "SEA": "Setting for 'The Old Man and the ___'",
+   "EWE": "Ram's mate",
+   "HEY": "'___ there, stranger!'",
+   "IMP": "Pint-sized prankster",
+   "BIB": "Lobster-dinner accessory",
+   "FOR": "Pro",
+   "IRIS": "Flower named for a Greek rainbow goddess",
+   "SPED": "Got a ticket, maybe?",
+   "TERMS": "Things accepted without being read, typically?",
+   "TUFT": "Cowlick, e.g.",
+   "DALE": "Chip's chipmunk pal",
+   "TORE": "Ripped",
+   "SLAW": "Picnic side made from shredded cabbage",
+   "ICY": "Hardly a warm welcome?",
+   "ORE": "Rock worth mining",
+   "LYE": "Drain cleaner chemical",
+   "THUS": "Therefore",
+   "SYNC": "Lip-___ (mouth along)",
+   "SIGH": "Sound of relief or resignation",
+   "WEAR": "Have on",
+   "CLOSE": "Shut",
+   "GOSH": "Mild exclamation of surprise",
+   "YOKE": "Oxen's harness",
+   "WEE": "Teeny",
+   "KIT": "First-aid ___",
+   "DAY": "What 'carpe' seizes?"
+  },
+  "addedDate": "2026-12-16"
+ },
+ {
+  "id": "puzzler-mini-76",
+  "title": "Smooth Sailing",
+  "author": "Puzzler",
+  "date": "2027-01-06",
+  "grid": [
+   "##SHE",
+   "SEWED",
+   "AVOID",
+   "FERRY",
+   "END##"
+  ],
+  "phrases": [],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "straight",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on a two-block corner shape (not mini-75's four-corner shape). Easy, straight definitional clues with one '?', varying from medium/trivia mini-75. Ratings brief (obscure fill): every entry a common word."
+  },
+  "clues": {
+   "SHE": "Her, as a subject",
+   "SEWED": "Stitched",
+   "AVOID": "Steer clear of",
+   "FERRY": "Boat that carries cars across a bay",
+   "END": "Finish",
+   "SAFE": "Where valuables go, or what a sliding runner hopes to be?",
+   "EVEN": "Divisible by two",
+   "SWORD": "Fencer's weapon",
+   "HEIR": "One in line for a throne",
+   "EDDY": "Small whirlpool"
+  },
+  "addedDate": "2026-12-16"
  }
 ]
