@@ -10468,5 +10468,41 @@
    "EDDY": "Small whirlpool"
   },
   "addedDate": "2026-12-16"
+ },
+ {
+  "id": "puzzler-mini-77",
+  "title": "Chip Shot",
+  "author": "Puzzler",
+  "date": "2027-01-07",
+  "grid": [
+   "#CHIP",
+   "SHINE",
+   "LINES",
+   "INTRO",
+   "MOST#"
+  ],
+  "phrases": [],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "hard",
+   "themeType": "themeless",
+   "clueStyle": "wordplay-heavy",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on a two-corner-block shape (not mini-76's shape). Hard with wordplay-heavy clues and four '?' entries, varying from easy/straight mini-76. Ratings brief (obscure fill): every entry a common word."
+  },
+  "clues": {
+   "CHIP": "Bit in a cookie or a computer?",
+   "SHINE": "Take a ___ to (warm up to)",
+   "LINES": "Things a cast member runs?",
+   "INTRO": "Opening act?",
+   "MOST": "The lion's share",
+   "SLIM": "Like a long shot's chances",
+   "CHINO": "Twill fabric for khakis",
+   "HINTS": "Little pushes from a quizmaster?",
+   "INERT": "Like neon, chemically speaking",
+   "PESO": "Money south of the border"
+  },
+  "addedDate": "2026-12-17"
  }
 ]

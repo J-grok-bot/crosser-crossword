@@ -10732,5 +10732,44 @@ const PUZZLES=[
     "5": "Divisible by two"
    }
   }
+ },
+ {
+  "id": "puzzler-mini-77",
+  "title": "Chip Shot",
+  "author": "Puzzler",
+  "date": "2027-01-07",
+  "grid": [
+   "#CHIP",
+   "SHINE",
+   "LINES",
+   "INTRO",
+   "MOST#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "hard",
+   "themeType": "themeless",
+   "clueStyle": "wordplay-heavy",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on a two-corner-block shape (not mini-76's shape). Hard with wordplay-heavy clues and four '?' entries, varying from easy/straight mini-76. Ratings brief (obscure fill): every entry a common word."
+  },
+  "addedDate": "2026-12-17",
+  "clues": {
+   "across": {
+    "1": "Bit in a cookie or a computer?",
+    "5": "Take a ___ to (warm up to)",
+    "6": "Things a cast member runs?",
+    "7": "Opening act?",
+    "8": "The lion's share"
+   },
+   "down": {
+    "1": "Twill fabric for khakis",
+    "2": "Little pushes from a quizmaster?",
+    "3": "Like neon, chemically speaking",
+    "4": "Money south of the border",
+    "5": "Like a long shot's chances"
+   }
+  }
  }
 ];
