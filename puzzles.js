@@ -10771,5 +10771,121 @@ const PUZZLES=[
     "5": "Like a long shot's chances"
    }
   }
+ },
+ {
+  "id": "puzzler-11-48",
+  "title": "Looking Up",
+  "author": "Puzzler",
+  "date": "2026-12-28",
+  "grid": [
+   "LAB#WARS###",
+   "OIL#AXIOMS#",
+   "PROBLEMSET#",
+   "#SCAN###TEA",
+   "###NUT#GRIN",
+   "BACKTOFRONT",
+   "ALAS#PIE###",
+   "GOD###RANG#",
+   "#FRESHSTART",
+   "#TEAPOT#DOE",
+   "###TAPS#AWE"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "easy",
+   "themeType": "ends-with (last words can follow a common word, as the title hints)",
+   "clueStyle": "straightforward",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries; the title is the unlock. Theme family differs from the last two full-sizes (phrase form, oxymorons). Easy with straightforward clues, after medium 11-47. Built from a quality-ordered clean word list: no names, abbreviations, crosswordese or obscure foreign words in the fill."
+  },
+  "addedDate": "2026-12-18",
+  "clues": {
+   "across": {
+    "1": "Room with goggles and Bunsen burners",
+    "4": "Armed conflicts",
+    "8": "Engine lubricant",
+    "9": "Self-evident truths",
+    "12": "Math homework assignment",
+    "14": "Look over quickly",
+    "15": "Chamomile or Earl Grey",
+    "17": "Cashew or almond",
+    "19": "Big smile",
+    "20": "Reversed, as a sweater put on wrong",
+    "24": "\"Sadly, it was not to be\"",
+    "25": "Apple or cherry dessert",
+    "26": "Zeus or Apollo",
+    "27": "Sounded like a bell",
+    "30": "Clean slate",
+    "35": "Spouted vessel for brewing",
+    "36": "Adult female rabbit",
+    "37": "Faucets",
+    "38": "Wonder"
+   },
+   "down": {
+    "1": "Cut off, as a limb",
+    "2": "Haughty manners",
+    "3": "Voting group with shared interests",
+    "4": "Dark wood for fine furniture",
+    "5": "Chopping tool with a long handle",
+    "6": "Lip of a cup",
+    "7": "Three dots, three dashes, three dots",
+    "10": "Paris subway system",
+    "11": "Big beer mug",
+    "13": "A river's edges",
+    "16": "Hill-building insect",
+    "18": "Shirt or blouse",
+    "19": "Excellent",
+    "20": "Grocery store carrier",
+    "21": "High in the air",
+    "22": "Small group of trained leaders",
+    "23": "Gold medal finishes",
+    "28": "Zilch",
+    "29": "Get bigger",
+    "31": "Have a meal",
+    "32": "Place for a massage and a facial",
+    "33": "Bunny's movement",
+    "34": "Short-sleeved casual shirt"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-78",
+  "title": "Press Pass",
+  "author": "Puzzler",
+  "date": "2027-01-08",
+  "grid": [
+   "#GEL#",
+   "SAVES",
+   "USAGE",
+   "MEDIA",
+   "#SET#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 on the four-corner-block shape (not mini-77's shape). Medium, mixed clues with two '?' entries, varying from hard/wordplay-heavy mini-77. Ratings brief (obscure fill): common words, no live 4+ repeats."
+  },
+  "addedDate": "2026-12-18",
+  "clues": {
+   "across": {
+    "1": "Come together, as a new team",
+    "4": "Goalie stats",
+    "6": "Style manual topic",
+    "7": "Press corps, collectively",
+    "8": "Group of six or more games in tennis"
+   },
+   "down": {
+    "1": "Neon and argon",
+    "2": "Dodge",
+    "3": "Totally aboveboard, slangily",
+    "4": "Bottom line of a bill?",
+    "5": "The Dead one is really a salt lake?"
+   }
+  }
  }
 ];
