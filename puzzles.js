@@ -10887,5 +10887,121 @@ const PUZZLES=[
     "5": "The Dead one is really a salt lake?"
    }
   }
+ },
+ {
+  "id": "puzzler-11-49",
+  "title": "Fire Starters",
+  "author": "Puzzler",
+  "date": "2026-12-29",
+  "grid": [
+   "OFFS#AND###",
+   "LURE#FORT##",
+   "DRAWSTRAWS#",
+   "##YEW##BIAS",
+   "###REAL#SKI",
+   "HOUSESITTER",
+   "OWN#THAW###",
+   "GEMS##RIP##",
+   "#SETINSTONE",
+   "##TORE#CLAY",
+   "###WET#HYPE"
+  ],
+  "meta": {
+   "size": "11x11",
+   "difficulty": "medium",
+   "themeType": "word-before (first words can precede a common word, as the title hints)",
+   "clueStyle": "misdirection",
+   "source": "original",
+   "wordCount": 42,
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries; the title is the unlock. Theme family differs from 11-48 (ends-with) and the full-sizes before it. Medium with light misdirection (about 1 in 8 with '?'), after easy/straightforward 11-48; new grid shape. Built from a quality-ordered clean word list: no names, crosswordese or obscure foreign words in the fill."
+  },
+  "addedDate": "2026-12-19",
+  "clues": {
+   "across": {
+    "1": "Rubs out, in gangster films",
+    "5": "Conjunction in 'rock 'n' roll,' fully",
+    "8": "Bait",
+    "9": "Living room pillow project, perhaps",
+    "11": "Decide who gets the short end, in a way?",
+    "14": "Shrub that sounds like a pronoun",
+    "15": "Slant",
+    "17": "Genuine",
+    "20": "Go downhill on purpose?",
+    "21": "Person watching your place while you're away",
+    "25": "Hold the deed to",
+    "26": "Warming in diplomatic relations",
+    "27": "Rubies or sapphires",
+    "29": "Tear",
+    "31": "Unchangeable",
+    "36": "Raced (along)",
+    "37": "Potter's material",
+    "38": "Soaked",
+    "39": "Overblown promotion"
+   },
+   "down": {
+    "1": "Over the hill",
+    "2": "Mink's coat",
+    "3": "Unravel at the edges",
+    "4": "Ones with needles, or pipes under the street?",
+    "5": "Toward the back of the boat",
+    "6": "'Neither a borrower ___ a lender be'",
+    "7": "Lackluster",
+    "10": "Plot surprise",
+    "12": "Like candy, or a kind gesture",
+    "13": "For goodness' ___",
+    "16": "Title for Elton John",
+    "18": "Gray tree, or gray powder",
+    "19": "Fibbers",
+    "21": "Refuse to share",
+    "22": "Is in the red",
+    "23": "Like a goal still out of reach",
+    "24": "Involuntary jerk",
+    "28": "Put in the overhead bin",
+    "30": "Cotton/___ blend",
+    "32": "Anger",
+    "33": "Bottom line, after deductions",
+    "34": "Midday snooze",
+    "35": "Size up, visually"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-79",
+  "title": "Cover Story",
+  "author": "Puzzler",
+  "date": "2027-01-09",
+  "grid": [
+   "ACE##",
+   "COVER",
+   "NAIVE",
+   "EXCEL",
+   "##TRY"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "trivia",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Easy themeless 5x5 with trivia-leaning clues (two '?'), after hard (mini-77) and medium (mini-78). Shape differs from mini-78. Ratings brief (obscure fill): every entry is a common word scoring 90 on the Crossword Nexus list; no names, abbreviations or crosswordese."
+  },
+  "addedDate": "2026-12-19",
+  "clues": {
+   "across": {
+    "1": "Fighter pilot with five or more aerial victories",
+    "4": "What a band plays when the song isn't its own?",
+    "7": "Born yesterday, so to speak",
+    "8": "Microsoft program whose cells aren't biological?",
+    "9": "Give a whirl"
+   },
+   "down": {
+    "1": "Benzoyl peroxide targets it",
+    "2": "Sweet-talk",
+    "3": "Turn out, as a tenant",
+    "5": "\"Happily ___ after\"",
+    "6": "Lean (on)"
+   }
+  }
  }
 ];
