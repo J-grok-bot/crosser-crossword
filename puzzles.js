@@ -11003,5 +11003,121 @@ const PUZZLES=[
     "6": "Lean (on)"
    }
   }
+ },
+ {
+  "id": "puzzler-11-51",
+  "title": "Before the Ball",
+  "author": "Puzzler",
+  "date": "2026-12-31",
+  "grid": [
+   "CUT##WAS###",
+   "ASH##ALE###",
+   "BEACHGLASS#",
+   "##TOE###ONE",
+   "###LAB##DAY",
+   "HANDLUGGAGE",
+   "AXE##TOO###",
+   "SIX###EAT##",
+   "#STRESSTEST",
+   "###ARE##APE",
+   "###HAT##MAN"
+  ],
+  "meta": {
+   "difficulty": "easy",
+   "themeType": "word-before (first words can precede a common word, as the title hints)",
+   "clueStyle": "straightforward",
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries; the title is the unlock. Easy, straightforward clues to follow the hard 11-50 and vary the run. Grid shape not used by any shipped or queued 11x11. Built from the quality-ordered clean word list: no names, abbreviations, crosswordese or obscure foreign words in the fill.",
+   "wordCount": 42,
+   "source": "original",
+   "size": "11x11"
+  },
+  "addedDate": "2026-12-20",
+  "clues": {
+   "across": {
+    "1": "Trim, as a budget",
+    "4": "Used to be",
+    "7": "Tree whose wood makes many baseball bats",
+    "8": "Brown or amber pour",
+    "9": "Wave-smoothed shards found on the shore",
+    "14": "Steel-___ boots",
+    "15": "Single dollar bill",
+    "17": "Chemistry class setting",
+    "19": "Sunrise-to-sunset span",
+    "20": "Carry-on bags",
+    "25": "Firefighter's chopping tool",
+    "26": "Overly",
+    "27": "Half a dozen",
+    "28": "Dine",
+    "30": "Checkup for a bank or a heart",
+    "36": "\"What ___ the odds?\"",
+    "37": "Copy",
+    "38": "Bowler or boater",
+    "39": "___ of the house"
+   },
+   "down": {
+    "1": "Yellow ride in Manhattan",
+    "2": "Make the most of",
+    "3": "\"___'s the spirit!\"",
+    "4": "What a happy dog's tail does",
+    "5": "\"___ aboard!\"",
+    "6": "Red or Dead",
+    "10": "Common winter ailment",
+    "11": "Get better",
+    "12": "Fizzy drink",
+    "13": "Catch on a nail, as a sweater",
+    "16": "Organ with an iris",
+    "18": "However",
+    "20": "Is in possession of",
+    "21": "Line Earth spins around",
+    "22": "\"Who's ___?\"",
+    "23": "Leaves",
+    "24": "Barnyard animal known for nibbling anything",
+    "29": "Squad",
+    "31": "Cheerleader's shout",
+    "32": "Victorian ___",
+    "33": "Volleyball pass before a spike",
+    "34": "Resort with mud baths",
+    "35": "A decade's worth of years"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-80",
+  "title": "Light Reading",
+  "author": "Puzzler",
+  "date": "2027-01-10",
+  "grid": [
+   "##TWO",
+   "#JOIN",
+   "VERSE",
+   "ITCH#",
+   "ASH##"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "straightforward",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 from the quality-ordered clean word list: common words only, no names, abbreviations or crosswordese; at most one live 4+ repeat. Easy, straightforward clues after easy/trivia mini-79; diagonal-corner shape differs from mini-79."
+  },
+  "addedDate": "2026-12-20",
+  "clues": {
+   "across": {
+    "1": "Number of wheels on a bicycle",
+    "4": "Sign up for",
+    "5": "Poetry, or a stanza of it",
+    "6": "Mosquito bite aftereffect",
+    "7": "Volcanic fallout"
+   },
+   "down": {
+    "1": "Olympic flame carrier",
+    "2": "What a genie grants",
+    "3": "First number on a clock face",
+    "4": "Planes with no propellers",
+    "5": "Traveling by way of"
+   }
+  }
  }
 ];
