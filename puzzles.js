@@ -11119,5 +11119,121 @@ const PUZZLES=[
     "5": "Traveling by way of"
    }
   }
+ },
+ {
+  "id": "puzzler-11-52",
+  "title": "Body Language",
+  "author": "Puzzler",
+  "date": "2027-01-01",
+  "grid": [
+   "OWL##TAB###",
+   "RAY#VISA###",
+   "BIRDINHAND#",
+   "#TEAS###OUR",
+   "###RUST#PLY",
+   "THENAKEDEYE",
+   "WED#LIME###",
+   "OLD###PADS#",
+   "#MYLEFTFOOT",
+   "###ORES#CAR",
+   "###BAD##SKY"
+  ],
+  "meta": {
+   "difficulty": "medium",
+   "themeType": "ends-with category (last words share a category, as the title hints)",
+   "clueStyle": "mixed",
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries; the title is the unlock. Category-ending mechanism differs from 11-51 (word-before) and 11-50 (category start). Medium with mixed clues after easy 11-51; new grid shape. Built from the quality-ordered clean word list with category words kept out of the fill: no names, abbreviations, crosswordese or obscure foreign words.",
+   "wordCount": 42,
+   "source": "original",
+   "size": "11x11"
+  },
+  "addedDate": "2026-12-21",
+  "clues": {
+   "across": {
+    "1": "Barn bird with a heart-shaped face",
+    "4": "Browser window section",
+    "7": "Beam of light",
+    "8": "Travel document",
+    "9": "It's worth more than a pair in the bush",
+    "13": "Oolong and Earl Grey",
+    "14": "Belonging to you and me",
+    "16": "Iron's reddish coating",
+    "19": "Tissue layer",
+    "20": "Without a telescope, you see with it",
+    "24": "Tied the knot",
+    "25": "Margarita garnish",
+    "26": "Aged",
+    "27": "Apartments, slangily",
+    "30": "\"Yeah, right!\"",
+    "35": "Mined materials",
+    "36": "Sedan or coupe",
+    "37": "Not good",
+    "38": "Big ___ Country (Montana nickname)"
+   },
+   "down": {
+    "1": "Royal sphere at a coronation",
+    "2": "Hold your horses",
+    "3": "Harp-like instrument of ancient Greece",
+    "4": "Metal in pewter",
+    "5": "Gray powder in an urn",
+    "6": "Lamb's bleat",
+    "8": "Like a slideshow aid",
+    "10": "Mend, as socks",
+    "11": "Casual 'no way'",
+    "12": "Properly, as noted",
+    "15": "Catcher in the ___",
+    "17": "Jet ___",
+    "18": "Lures",
+    "20": "Couple",
+    "21": "Captain's post",
+    "22": "Swirl in a stream",
+    "23": "Turned a ___ ear (ignored)",
+    "28": "Physicians, informally",
+    "29": "Steep in water",
+    "31": "Tennis shot over a net-rusher's head",
+    "32": "Reign of a dynasty",
+    "33": "Gave dinner to",
+    "34": "Taste-test"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-81",
+  "title": "Element of Surprise",
+  "author": "Puzzler",
+  "date": "2027-01-11",
+  "grid": [
+   "#BAGS",
+   "VILLA",
+   "ARGON",
+   "STARK",
+   "THEY#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "trivia",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 from the quality-ordered clean word list: common words only, no names, abbreviations or crosswordese; at most one live 4+ repeat. Medium, trivia-leaning clues; shape differs from mini-80."
+  },
+  "addedDate": "2026-12-21",
+  "clues": {
+   "across": {
+    "1": "Luggage carousel items",
+    "5": "Mediterranean vacation rental",
+    "6": "Noble gas in some light bulbs",
+    "7": "Bleak and bare",
+    "8": "Pronoun for a group"
+   },
+   "down": {
+    "1": "Delivery room event",
+    "2": "Pond scum, scientifically",
+    "3": "Fame and honor",
+    "4": "Went to the bottom, like the Titanic",
+    "5": "Immense"
+   }
+  }
  }
 ];
