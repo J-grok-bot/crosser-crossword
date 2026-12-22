@@ -11235,5 +11235,121 @@ const PUZZLES=[
     "5": "Immense"
    }
   }
+ },
+ {
+  "id": "puzzler-11-53",
+  "title": "First Coat",
+  "author": "Puzzler",
+  "date": "2027-01-02",
+  "grid": [
+   "ANT#LARK###",
+   "GOO#APIECE#",
+   "ORANGEPEEL#",
+   "##DUO##LADY",
+   "###NOM##SEE",
+   "REDSNAPPERS",
+   "AXE##PAL###",
+   "WEPT##SAD##",
+   "#CORALSNAKE",
+   "#STATUE#SON",
+   "###PEGS#HID"
+  ],
+  "meta": {
+   "difficulty": "hard",
+   "themeType": "starts-with category (first words share a category, as the title hints)",
+   "clueStyle": "misdirection",
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries; the title is the unlock. Hard with terse, misdirecting clues after the medium 11-52; new grid shape. Built from the quality-ordered clean word list with category words kept out of the fill: no names in the fill, no abbreviations beyond common informal words, no crosswordese.",
+   "wordCount": 42,
+   "source": "original",
+   "size": "11x11"
+  },
+  "addedDate": "2026-12-22",
+  "clues": {
+   "across": {
+    "1": "Hill worker",
+    "4": "Caper",
+    "8": "Gunk",
+    "9": "Per",
+    "12": "Zest source",
+    "14": "Act for a pair?",
+    "15": "Madam",
+    "17": "___ de guerre",
+    "19": "Bishop's seat",
+    "20": "Gulf catches",
+    "25": "Can",
+    "26": "Mate",
+    "27": "Cried",
+    "29": "Down",
+    "31": "Venomous banded serpent",
+    "36": "Figure in a park",
+    "37": "Junior",
+    "38": "Identifies, informally",
+    "39": "Stashed"
+   },
+   "down": {
+    "1": "Back",
+    "2": "Conjunction after 'neither'",
+    "3": "Mr. ___ of 'The Wind in the Willows'",
+    "4": "Atoll's center",
+    "5": "Copy, unflatteringly",
+    "6": "Rend",
+    "7": "Boat's spine",
+    "10": "Knock off",
+    "11": "Senior",
+    "13": "Habitual wearers?",
+    "16": "Agreeable answer",
+    "18": "Lay out",
+    "20": "Unprocessed",
+    "21": "Top brass",
+    "22": "Storage site",
+    "23": "Goes by",
+    "24": "Scheme",
+    "28": "Mouth, slangily",
+    "30": "Pinch",
+    "32": "Bolted",
+    "33": "Galoot",
+    "34": "Pond swimmer",
+    "35": "Tip"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-82",
+  "title": "Sharp Senses",
+  "author": "Puzzler",
+  "date": "2027-01-12",
+  "grid": [
+   "HERS#",
+   "EXAM#",
+   "MITES",
+   "#TILE",
+   "#SOLE"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "hard",
+   "themeType": "themeless",
+   "clueStyle": "misdirection",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 from the quality-ordered clean word list: common words only, no names, abbreviations or crosswordese; at most one live 4+ repeat. Hard, misdirection clues (two '?'); stair-step shape differs from mini-81."
+  },
+  "addedDate": "2026-12-22",
+  "clues": {
+   "across": {
+    "1": "Towel label opposite 'His'",
+    "5": "It may be graded on a curve?",
+    "6": "Tiny arachnids",
+    "8": "Scrabble piece",
+    "9": "Only, as a survivor"
+   },
+   "down": {
+    "1": "Bottom edge of a skirt",
+    "2": "They're marked in red at the theater",
+    "3": "Two-to-one, say",
+    "4": "Sense handled by the nose",
+    "7": "Understand, as a point"
+   }
+  }
  }
 ];
