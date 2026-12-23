@@ -11351,5 +11351,121 @@ const PUZZLES=[
     "7": "Understand, as a point"
    }
   }
+ },
+ {
+  "id": "puzzler-11-54",
+  "title": "Say It Again",
+  "author": "Puzzler",
+  "date": "2027-01-03",
+  "grid": [
+   "RAP##SLOG##",
+   "ILL##PAIRS#",
+   "BLOWBYBLOW#",
+   "##TIE###TEA",
+   "###LET##TAN",
+   "WORDFORWORD",
+   "AWE##OUR###",
+   "RIM###BET##",
+   "#NAMEBYNAME",
+   "#GRAVE##CAN",
+   "##KNEE##ODD"
+  ],
+  "meta": {
+   "difficulty": "medium",
+   "themeType": "repetition phrases (the title hints at the shared pattern)",
+   "clueStyle": "trivia",
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries; the title is the unlock. Medium, trivia-leaning clues after the hard 11-53; grid shape not used by any queued 11x11. Built from the quality-ordered clean word list with all queued 4+ words banned for reuse headroom: no names in the fill, no crosswordese.",
+   "wordCount": 42,
+   "source": "original",
+   "size": "11x11"
+  },
+  "addedDate": "2026-12-23",
+  "clues": {
+   "across": {
+    "1": "Kendrick Lamar's genre",
+    "4": "Long, tiring trudge",
+    "8": "Under the weather",
+    "9": "Figure skating event for two",
+    "11": "Like a ringside account, round after round",
+    "14": "Deadlock",
+    "15": "Cargo dumped in Boston Harbor in 1773",
+    "17": "Tennis serve do-over",
+    "19": "Beach souvenir?",
+    "20": "Verbatim",
+    "25": "Jaw-dropping feeling",
+    "26": "Not their",
+    "27": "Basketball hoop's edge",
+    "28": "Put money on",
+    "30": "How a teacher might take roll",
+    "36": "Serious",
+    "37": "Tin container",
+    "38": "Joint with a cap",
+    "39": "Like 1, 3 or 5"
+   },
+   "down": {
+    "1": "Spare part?",
+    "2": "Every last one",
+    "3": "Storyline",
+    "4": "James Bond, e.g.",
+    "5": "Popular retriever, for short",
+    "6": "Lube, as a squeaky hinge",
+    "7": "Cave on Capri, famously blue",
+    "10": "Take an oath",
+    "12": "Untamed",
+    "13": "Grievance, slangily",
+    "16": "Connecting word",
+    "18": "In addition",
+    "20": "Card game for kids",
+    "21": "Unpaid",
+    "22": "Comment",
+    "23": "July birthstone",
+    "24": "Tiny bird with a cocked tail",
+    "29": "Tuesday dinner, in an alliterative tradition",
+    "31": "Isle of ___",
+    "32": "December 24 or 31, e.g.",
+    "33": "Social gathering for quilters",
+    "34": "Furious",
+    "35": "Wrap up"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-83",
+  "title": "Raw Deal",
+  "author": "Puzzler",
+  "date": "2027-01-13",
+  "grid": [
+   "#SIFT",
+   "#USER",
+   "ASSAY",
+   "SHUT#",
+   "PIES#"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 from the quality-ordered clean word list: common words only, no names, abbreviations or crosswordese; at most one live 4+ repeat. Medium, mixed clues; side-block shape differs from mini-82."
+  },
+  "addedDate": "2026-12-23",
+  "clues": {
+   "across": {
+    "1": "Sort (through) carefully",
+    "5": "Login holder",
+    "6": "Test, as ore",
+    "7": "Closed",
+    "8": "Bakery case lineup"
+   },
+   "down": {
+    "1": "Food often eaten with chopsticks and wasabi",
+    "2": "Magazine edition",
+    "3": "Impressive accomplishments",
+    "4": "Sample, as a new dish",
+    "6": "Venomous snake of Egypt"
+   }
+  }
  }
 ];
