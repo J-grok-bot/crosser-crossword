@@ -11467,5 +11467,121 @@ const PUZZLES=[
     "6": "Venomous snake of Egypt"
    }
   }
+ },
+ {
+  "id": "puzzler-11-55",
+  "title": "Poles Apart",
+  "author": "Puzzler",
+  "date": "2027-01-04",
+  "grid": [
+   "ASP##PEP###",
+   "SKA#PENAL##",
+   "HIGHANDLOW#",
+   "##EAT###CAT",
+   "###TIP#MAYO",
+   "TRUEORFALSE",
+   "WIND#OUT###",
+   "OFF###NEW##",
+   "#FIREANDICE",
+   "##TERRY#GUY",
+   "###FAT##SEE"
+  ],
+  "meta": {
+   "difficulty": "hard",
+   "themeType": "paired-phrase theme (the title hints at what each pair shares)",
+   "clueStyle": "misdirection",
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries; the title is the unlock. Hard, misdirection clues with several '?' after the medium 11-54; grid shape differs from 11-54. Built from the quality-ordered clean word list with all queued 4+ words banned for reuse headroom: no names in the fill, no crosswordese.",
+   "wordCount": 42,
+   "source": "original",
+   "size": "11x11"
+  },
+  "addedDate": "2026-12-24",
+  "clues": {
+   "across": {
+    "1": "Cleopatra's undoing",
+    "4": "Spirit at a rally",
+    "7": "Genre with offbeat upstrokes",
+    "8": "Relating to punishment",
+    "10": "Everywhere, in a thorough search",
+    "13": "Bolt, say",
+    "14": "Cool jazz musician, in slang",
+    "16": "Hint",
+    "18": "Deli spread",
+    "19": "Quiz format with a 50-50 shot",
+    "23": "Breeze",
+    "24": "Retired, at the plate",
+    "25": "Not quite right",
+    "26": "Fresh",
+    "28": "Robert Frost poem pondering the world's fate",
+    "34": "Towel fabric",
+    "35": "Fellow",
+    "36": "Like a chance that's actually slim?",
+    "37": "Get the picture"
+   },
+   "down": {
+    "1": "Fireplace leftover",
+    "2": "Head downhill?",
+    "3": "One side of a leaf",
+    "4": "Pig's home",
+    "5": "Tight ___ (football position)",
+    "6": "Sidekick",
+    "8": "Grill site",
+    "9": "Train that makes every stop",
+    "11": "Couldn't stand",
+    "12": "Methods",
+    "15": "Little piggy?",
+    "17": "Expert",
+    "18": "Paired up, as socks?",
+    "19": "Pair",
+    "20": "Guitar hook",
+    "21": "Not in shape",
+    "22": "Strange, or comical",
+    "27": "Toupees and such",
+    "29": "Whistle blower?",
+    "30": "Pitcher's stat",
+    "31": "Studio work",
+    "32": "Pool stick",
+    "33": "Storm center"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-84",
+  "title": "Hit the Books",
+  "author": "Puzzler",
+  "date": "2027-01-14",
+  "grid": [
+   "##FED",
+   "STUDY",
+   "LUNGE",
+   "INKED",
+   "DAY##"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "straightforward",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 from the quality-ordered clean word list: common words only, no names in the fill, no abbreviations or crosswordese; at most one live 4+ repeat and no overlap with queued puzzles. Easy, straightforward clues; two-corner block shape not used by any queued mini."
+  },
+  "addedDate": "2026-12-24",
+  "clues": {
+   "across": {
+    "1": "Nourished",
+    "4": "Cram before a final",
+    "6": "Fencer's forward thrust",
+    "7": "Signed, as a contract",
+    "8": "Sunup-to-sundown stretch"
+   },
+   "down": {
+    "1": "Like a James Brown groove",
+    "2": "Slight advantage in a close game",
+    "3": "Colored, as hair",
+    "4": "Came into home plate feet-first",
+    "5": "Fish in a classic melt sandwich"
+   }
+  }
  }
 ];
