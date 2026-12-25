@@ -11583,5 +11583,121 @@ const PUZZLES=[
     "5": "Fish in a classic melt sandwich"
    }
   }
+ },
+ {
+  "id": "puzzler-11-56",
+  "title": "Tongue Twisters",
+  "author": "Puzzler",
+  "date": "2027-01-05",
+  "grid": [
+   "ARE##TOSS##",
+   "RAY#FORMAT#",
+   "CHERRYCOLA#",
+   "##DOE##GALL",
+   "###ASK##MOO",
+   "HARDHITTING",
+   "ALE##DEW###",
+   "WILT##NIT##",
+   "#GOODASGOLD",
+   "#NATURE#MAY",
+   "##DEEM##BYE"
+  ],
+  "meta": {
+   "difficulty": "easy",
+   "themeType": "sound-pattern phrases (the title hints at what each theme entry does)",
+   "clueStyle": "straightforward",
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries; the title is the unlock. Easy, straightforward clues after the hard 11-55; grid shape differs from 11-54/55. Built from the quality-ordered clean word list with all queued 4+ words banned for reuse headroom: no names in the fill, no crosswordese.",
+   "wordCount": 42,
+   "source": "original",
+   "size": "11x11"
+  },
+  "addedDate": "2026-12-25",
+  "clues": {
+   "across": {
+    "1": "Exist",
+    "4": "Fling",
+    "8": "Beam of sunlight",
+    "9": "Layout",
+    "11": "Fruity soda fountain order",
+    "13": "Bambi's mother, for one",
+    "14": "Nerve, as in impudence",
+    "16": "Pose a question",
+    "18": "Cow's comment?",
+    "19": "Like a tough investigative report",
+    "24": "Brewpub order",
+    "25": "Morning moisture on a lawn",
+    "26": "Droop, as a thirsty plant",
+    "28": "Tiny louse egg",
+    "30": "Perfectly well-behaved",
+    "35": "The great outdoors",
+    "36": "Month after April",
+    "37": "Consider",
+    "38": "\"See ya!\""
+   },
+   "down": {
+    "1": "Story's shape, to a screenwriter",
+    "2": "Cheer syllable",
+    "3": "Looked over",
+    "4": "Plaything",
+    "5": "Tolkien villain",
+    "6": "Big-city haze",
+    "7": "Deli sausage",
+    "9": "Just picked",
+    "10": "Eagle's claw",
+    "12": "Highway",
+    "15": "Fireplace fuel",
+    "17": "Youngster",
+    "19": "Hem and ___",
+    "20": "Line up",
+    "21": "Refresh, as a web page",
+    "22": "On edge",
+    "23": "Small branch",
+    "27": "Lug around",
+    "29": "Pharaoh's resting place",
+    "31": "Expected, as a baby",
+    "32": "Equip for battle",
+    "33": "Set down gently",
+    "34": "Tie-___ (hippie shirt style)"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-85",
+  "title": "No Vacancy",
+  "author": "Puzzler",
+  "date": "2027-01-15",
+  "grid": [
+   "SNOUT",
+   "MANNA",
+   "ACIDS",
+   "SHOUT",
+   "HONEY"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "wordplay",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 from the quality-ordered clean word list: common words only, no names in the fill, no abbreviations or crosswordese; at most one live 4+ repeat and no overlap with queued puzzles. Medium, wordplay clues (two '?'); fully open grid with no black squares."
+  },
+  "addedDate": "2026-12-25",
+  "clues": {
+   "across": {
+    "1": "Pig's nose",
+    "6": "Heaven-sent food",
+    "7": "Lemon juice and vinegar, chemically",
+    "8": "Raise one's voice",
+    "9": "Term of endearment that's also a spread"
+   },
+   "down": {
+    "1": "Big hit, at the box office or on the court",
+    "2": "Loaded chip?",
+    "3": "Something that makes a chef cry?",
+    "4": "Excessive, as stress",
+    "5": "Mouthwatering"
+   }
+  }
  }
 ];
