@@ -11699,5 +11699,121 @@ const PUZZLES=[
     "5": "Mouthwatering"
    }
   }
+ },
+ {
+  "id": "puzzler-11-57",
+  "title": "Overlap",
+  "author": "Puzzler",
+  "date": "2027-01-06",
+  "grid": [
+   "RED##GAP###",
+   "AGO#SONIC##",
+   "HOTSHOTGUN#",
+   "##SHE###MUG",
+   "###EAR#TIDE",
+   "GOLDFISHNET",
+   "APES#PAR###",
+   "SUM###LOW##",
+   "#SUNSETBACK",
+   "##RALLY#DOE",
+   "###GYM##EGG"
+  ],
+  "meta": {
+   "difficulty": "medium",
+   "themeType": "mashup phrases (the title hints at how each theme entry is built)",
+   "clueStyle": "wordplay",
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries; the title is the unlock. Medium, wordplay clues ('?' on the theme entries) after the easy 11-56; grid shape differs from 11-56. Built from the quality-ordered clean word list with all queued 4+ words banned for reuse headroom: no names in the fill, no crosswordese.",
+   "wordCount": 42,
+   "source": "original",
+   "size": "11x11"
+  },
+  "addedDate": "2026-12-26",
+  "clues": {
+   "across": {
+    "1": "Like a stop sign",
+    "4": "\"Mind the ___\" (London Tube warning)",
+    "7": "Years ___ (long since)",
+    "8": "___ boom",
+    "10": "Show-off's double-barreled weapon?",
+    "13": "Pronoun for a ship",
+    "14": "Coffee holder",
+    "16": "It may be lent to a friend",
+    "18": "Ebb and flow",
+    "19": "Mesh scoop for a carnival-prize pet?",
+    "23": "Mimics",
+    "24": "Golf standard",
+    "25": "Bottom line of an addition problem",
+    "26": "Like a limbo bar, eventually",
+    "28": "Delay at dusk?",
+    "34": "Comeback",
+    "35": "Deer with no antlers",
+    "36": "Place to pump iron",
+    "37": "Omelet ingredient"
+   },
+   "down": {
+    "1": "Pep squad syllable",
+    "2": "It might need stroking",
+    "3": "Polka pattern",
+    "4": "Slime, informally",
+    "5": "Picnic invader",
+    "6": "Sty dweller",
+    "8": "Bundle of wheat",
+    "9": "Chili powder spice",
+    "11": "Loses, as fur",
+    "12": "Like some art-class models",
+    "15": "Catch, as a joke",
+    "17": "Shred",
+    "18": "Pulse",
+    "19": "Fill-up stuff",
+    "20": "Composer's work",
+    "21": "Madagascar primate",
+    "22": "Like pretzels",
+    "27": "Walk through shallow water",
+    "29": "Badger",
+    "30": "Crafty",
+    "31": "Tree on many a Main Street",
+    "32": "Small part of a big machine",
+    "33": "Frat party barrel"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-86",
+  "title": "Top Brass",
+  "author": "Puzzler",
+  "date": "2027-01-16",
+  "grid": [
+   "BOSS#",
+   "AUTOS",
+   "STOLE",
+   "SERVE",
+   "#DEEP"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "trivia",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 from the quality-ordered clean word list: common words only, no names in the fill, no abbreviations or crosswordese; at most one live 4+ repeat and no overlap with queued puzzles. Medium, trivia-leaning clues; corner-block shape differs from the previous mini."
+  },
+  "addedDate": "2026-12-26",
+  "clues": {
+   "across": {
+    "1": "Springsteen's nickname, with 'The'",
+    "5": "Detroit products",
+    "7": "Fur wrap for the opera",
+    "8": "Tennis point starter",
+    "9": "Like the Mariana Trench"
+   },
+   "down": {
+    "1": "Lowest male singing voice",
+    "2": "Exposed, as a secret agent",
+    "3": "Mom-and-pop business",
+    "4": "Crack, as a case",
+    "6": "Ooze slowly"
+   }
+  }
  }
 ];
