@@ -11815,5 +11815,121 @@ const PUZZLES=[
     "6": "Ooze slowly"
    }
   }
+ },
+ {
+  "id": "puzzler-11-58",
+  "title": "Monotones",
+  "author": "Puzzler",
+  "date": "2027-01-07",
+  "grid": [
+   "BIN##DATUM#",
+   "ARE#CORONA#",
+   "NEWSLETTER#",
+   "##TEA###VIE",
+   "###DID#GENE",
+   "PANAMACANAL",
+   "AMEN#DAM###",
+   "RIB###RED##",
+   "#DUMBSTRUCK",
+   "#SLEEPS#SUE",
+   "#TANGY##TRY"
+  ],
+  "meta": {
+   "difficulty": "easy",
+   "themeType": "letter-constraint theme (the title hints at what each theme entry shares)",
+   "clueStyle": "straightforward",
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries; the title is the unlock. Easy, straightforward clues; a theme mechanism not used by any queued puzzle. Built from the quality-ordered clean word list with all queued 4+ words banned for reuse headroom.",
+   "wordCount": 42,
+   "source": "original",
+   "size": "11x11"
+  },
+  "addedDate": "2026-12-27",
+  "clues": {
+   "across": {
+    "1": "Recycling container",
+    "4": "Single piece of information",
+    "9": "'We ___ the Champions'",
+    "10": "Sun's outer glow, seen during an eclipse",
+    "11": "Monthly email update from a club, say",
+    "13": "Earl Grey, for one",
+    "14": "Jockey for position",
+    "16": "Pulled off",
+    "18": "Unit of heredity",
+    "19": "Shortcut between the Atlantic and Pacific",
+    "23": "Word that ends a prayer",
+    "24": "Hoover or Grand Coulee",
+    "25": "Tease playfully",
+    "26": "Like a ripe tomato",
+    "28": "Too stunned to speak",
+    "34": "Catches some Z's",
+    "35": "Seek damages from",
+    "36": "Zesty, like lemonade",
+    "37": "Give it a whirl"
+   },
+   "down": {
+    "1": "Put the kibosh on",
+    "2": "Strong displeasure",
+    "3": "Small salamander",
+    "4": "Bambi's mother, e.g.",
+    "5": "Museum display",
+    "6": "Kindergartner-to-be",
+    "7": "Bumpy, as a road",
+    "8": "Boat docking spot",
+    "10": "Insurance filing",
+    "12": "Four-door car",
+    "15": "Slippery swimmer",
+    "17": "Father's Day honoree",
+    "18": "Twitch streamer, often",
+    "19": "Golfer's target score",
+    "20": "Surrounded by",
+    "21": "Stellar nursery in deep space",
+    "22": "Grocery store fleet",
+    "27": "Furniture polisher's target",
+    "29": "Gents",
+    "30": "Sit up for a treat, as a pup",
+    "31": "Secret agent",
+    "32": "Mangy mutt",
+    "33": "Piano part"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-87",
+  "title": "Hard Copy",
+  "author": "Puzzler",
+  "date": "2027-01-17",
+  "grid": [
+   "SMACK",
+   "COLON",
+   "ALIVE",
+   "LABEL",
+   "PRINT"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "hard",
+   "themeType": "themeless",
+   "clueStyle": "misdirection",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 from the quality-ordered clean word list: common words only, no names in the fill, no abbreviations or crosswordese; at most one live 4+ repeat and no overlap with queued puzzles. Hard, misdirection clues; fully open grid, but not adjacent to the other open mini."
+  },
+  "addedDate": "2026-12-27",
+  "clues": {
+   "across": {
+    "1": "Noisy kiss",
+    "6": "It's found between hours and minutes",
+    "7": "Kicking, as the saying goes",
+    "8": "Record company, or a sticker",
+    "9": "Newspaper medium"
+   },
+   "down": {
+    "1": "Resell concert tickets at a markup",
+    "2": "Grinder in your mouth?",
+    "3": "Story a detective checks",
+    "4": "Gathering of witches",
+    "5": "Got down for a proposal, say"
+   }
+  }
  }
 ];
