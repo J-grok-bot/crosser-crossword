@@ -11931,5 +11931,121 @@ const PUZZLES=[
     "5": "Got down for a proposal, say"
    }
   }
+ },
+ {
+  "id": "puzzler-11-59",
+  "title": "Well, I Never",
+  "author": "Puzzler",
+  "date": "2027-01-08",
+  "grid": [
+   "HAS##SAW###",
+   "EGO#TORAH##",
+   "YOUDONTSAY#",
+   "##PET###VET",
+   "###WED#ROLE",
+   "ITSAMIRACLE",
+   "MOOR#MUD###",
+   "POD###NIT##",
+   "#NOWAYNOHOW",
+   "##MORAY#AWE",
+   "###KEY##NET"
+  ],
+  "meta": {
+   "difficulty": "hard",
+   "themeType": "category theme (the title hints at what the theme entries share)",
+   "clueStyle": "misdirection",
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries; the title is the unlock. Hard, misdirection-leaning clues after the easy 11-58; grid shape differs from 11-58. Built from the quality-ordered clean word list with all queued 4+ words banned for reuse headroom.",
+   "wordCount": 42,
+   "source": "original",
+   "size": "11x11"
+  },
+  "addedDate": "2026-12-28",
+  "clues": {
+   "across": {
+    "1": "Is down with, as a cold",
+    "4": "Tool with teeth",
+    "7": "It can be bruised or inflated",
+    "8": "Scroll read at a bar mitzvah",
+    "10": "Sarcastic response to something obvious",
+    "13": "Goldfish, perhaps",
+    "14": "Check out thoroughly, as a candidate",
+    "16": "Got hitched",
+    "18": "Part to play",
+    "19": "Exclamation after an unlikely recovery",
+    "23": "Heath in 'Wuthering Heights'",
+    "24": "Pigpen goo",
+    "25": "Pea house?",
+    "26": "Something a picker picks",
+    "28": "Emphatic, rhyming refusal",
+    "34": "Toothy reef lurker",
+    "35": "Wonderment",
+    "36": "Florida ___ (island)",
+    "37": "Take-home amount"
+   },
+   "down": {
+    "1": "Casual greeting across a room",
+    "2": "Back, in time",
+    "3": "Chowder, e.g.",
+    "4": "Heir, often",
+    "5": "Craft",
+    "6": "Once existed",
+    "8": "Carved clan emblem",
+    "9": "Cry ___ (Shakespearean battle shout)",
+    "11": "Lab flask named for a Scottish chemist",
+    "12": "Holler",
+    "15": "Shirt with no buttons",
+    "17": "Turn down, as lights",
+    "18": "AM or FM",
+    "19": "Little rascal",
+    "20": "Bugs, e.g.",
+    "21": "City paired with Gomorrah",
+    "22": "Like a soft-boiled yolk",
+    "27": "Rather ___",
+    "29": "Stir-fry pan",
+    "30": "Plural present of 'be'",
+    "31": "Cheer",
+    "32": "Have a tab",
+    "33": "Like freshly applied paint"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-88",
+  "title": "Budget Cuts",
+  "author": "Puzzler",
+  "date": "2027-01-18",
+  "grid": [
+   "ART##",
+   "POOR#",
+   "TAXES",
+   "#RIDE",
+   "##NOT"
+  ],
+  "meta": {
+   "size": "5x5",
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "straightforward",
+   "source": "original",
+   "wordCount": 10,
+   "notes": "Themeless 5x5 from the quality-ordered clean word list: common words only, no abbreviations or crosswordese; minimal live 4+ repeats and no overlap with queued puzzles. Easy, straightforward clues; corner-stair block shape."
+  },
+  "addedDate": "2026-12-28",
+  "clues": {
+   "across": {
+    "1": "Painting and sculpture, collectively",
+    "4": "Strapped for cash",
+    "6": "April 15 payments",
+    "8": "Lift to the airport, say",
+    "9": "Boolean search operator"
+   },
+   "down": {
+    "1": "Right on the money, as a remark",
+    "2": "Lion's sound",
+    "3": "Poison",
+    "5": "Second attempt",
+    "7": "Group of matching golf clubs"
+   }
+  }
  }
 ];
