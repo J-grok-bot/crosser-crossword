@@ -12047,5 +12047,249 @@ const PUZZLES=[
     "7": "Group of matching golf clubs"
    }
   }
+ },
+ {
+  "id": "puzzler-11-67",
+  "title": "Berry Patch",
+  "author": "Puzzler",
+  "date": "2027-01-16",
+  "grid": [
+   "NOW##LOW###",
+   "AIR#SALAD##",
+   "BLACKBERRY#",
+   "##PHI###YES",
+   "###ALL#TEAK",
+   "HUCKLEBERRY",
+   "OKRA#ELM###",
+   "TEA###OPT##",
+   "#STRAWBERRY",
+   "##EASES#EYE",
+   "###THE##KEN"
+  ],
+  "meta": {
+   "difficulty": "medium",
+   "themeType": "category theme (the title hints at what the theme entries share)",
+   "clueStyle": "mixed",
+   "source": "original",
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries sharing a category; the title is the unlock. Medium difficulty, mixed clues. Grid shape differs from the last shipped 11x11. Fill from the quality-ordered clean word list; reuse within caps against live and banked puzzles.",
+   "size": "11x11",
+   "wordCount": 42
+  },
+  "cluesByNumber": {
+   "across": {
+    "1": "At this moment",
+    "4": "Not high",
+    "7": "Broadcast medium, or a tune",
+    "8": "Caesar or Cobb dish",
+    "10": "Dark bramble fruit, or an old phone brand",
+    "13": "Greek letter in a fraternity name",
+    "14": "Opposite of a refusal",
+    "16": "The entire amount",
+    "18": "Wood used for outdoor furniture",
+    "19": "Twain pal of Tom Sawyer, familiarly",
+    "23": "Green pod sliced into gumbo",
+    "24": "Tree once common along New England streets",
+    "25": "Drink served with scones",
+    "26": "___ in (choose to participate)",
+    "28": "Red fruit often served with shortcake",
+    "34": "Makes less painful",
+    "35": "Organ behind a contact lens",
+    "36": "Article before a specific noun",
+    "37": "Range of knowledge"
+   },
+   "down": {
+    "1": "Catch, as a thief",
+    "2": "Cooking liquid from olives",
+    "3": "Gift covering, or a tortilla sandwich",
+    "4": "Room where experiments happen",
+    "5": "Cry heard at a bullfight",
+    "6": "Armed conflict",
+    "8": "Ability gained through practice",
+    "9": "Laundry appliance next to the washer",
+    "11": "Singer Khan of 'I'm Every Woman'",
+    "12": "Twelve months",
+    "15": "Place to look for constellations",
+    "17": "Sheltered side, on a ship",
+    "18": "Arizona city next to Phoenix",
+    "19": "Fresh off the press, as news?",
+    "20": "Small Hawaiian stringed instruments, informally",
+    "21": "Wooden shipping box",
+    "22": "Shapeless lumps",
+    "27": "Long, difficult journey",
+    "29": "Rodent, or a tattletale",
+    "30": "Gray remains in a fireplace",
+    "31": "Very small, in Scotland",
+    "32": "Grain in some whiskeys",
+    "33": "Strong desire, or Japanese money"
+   }
+  },
+  "answersByNumber": {
+   "across": {
+    "1": "NOW",
+    "4": "LOW",
+    "7": "AIR",
+    "8": "SALAD",
+    "10": "BLACKBERRY",
+    "13": "PHI",
+    "14": "YES",
+    "16": "ALL",
+    "18": "TEAK",
+    "19": "HUCKLEBERRY",
+    "23": "OKRA",
+    "24": "ELM",
+    "25": "TEA",
+    "26": "OPT",
+    "28": "STRAWBERRY",
+    "34": "EASES",
+    "35": "EYE",
+    "36": "THE",
+    "37": "KEN"
+   },
+   "down": {
+    "1": "NAB",
+    "2": "OIL",
+    "3": "WRAP",
+    "4": "LAB",
+    "5": "OLE",
+    "6": "WAR",
+    "8": "SKILL",
+    "9": "DRYER",
+    "11": "CHAKA",
+    "12": "YEAR",
+    "15": "SKY",
+    "17": "LEE",
+    "18": "TEMPE",
+    "19": "HOT",
+    "20": "UKES",
+    "21": "CRATE",
+    "22": "BLOBS",
+    "27": "TREK",
+    "29": "RAT",
+    "30": "ASH",
+    "31": "WEE",
+    "32": "RYE",
+    "33": "YEN"
+   }
+  },
+  "addedDate": "2027-01-01",
+  "clues": {
+   "across": {
+    "1": "At this moment",
+    "4": "Not high",
+    "7": "Broadcast medium, or a tune",
+    "8": "Caesar or Cobb dish",
+    "10": "Dark bramble fruit, or an old phone brand",
+    "13": "Greek letter in a fraternity name",
+    "14": "Opposite of a refusal",
+    "16": "The entire amount",
+    "18": "Wood used for outdoor furniture",
+    "19": "Twain pal of Tom Sawyer, familiarly",
+    "23": "Green pod sliced into gumbo",
+    "24": "Tree once common along New England streets",
+    "25": "Drink served with scones",
+    "26": "___ in (choose to participate)",
+    "28": "Red fruit often served with shortcake",
+    "34": "Makes less painful",
+    "35": "Organ behind a contact lens",
+    "36": "Article before a specific noun",
+    "37": "Range of knowledge"
+   },
+   "down": {
+    "1": "Catch, as a thief",
+    "2": "Cooking liquid from olives",
+    "3": "Gift covering, or a tortilla sandwich",
+    "4": "Room where experiments happen",
+    "5": "Cry heard at a bullfight",
+    "6": "Armed conflict",
+    "8": "Ability gained through practice",
+    "9": "Laundry appliance next to the washer",
+    "11": "Singer Khan of 'I'm Every Woman'",
+    "12": "Twelve months",
+    "15": "Place to look for constellations",
+    "17": "Sheltered side, on a ship",
+    "18": "Arizona city next to Phoenix",
+    "19": "Fresh off the press, as news?",
+    "20": "Small Hawaiian stringed instruments, informally",
+    "21": "Wooden shipping box",
+    "22": "Shapeless lumps",
+    "27": "Long, difficult journey",
+    "29": "Rodent, or a tattletale",
+    "30": "Gray remains in a fireplace",
+    "31": "Very small, in Scotland",
+    "32": "Grain in some whiskeys",
+    "33": "Strong desire, or Japanese money"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-99",
+  "title": "Seven Deadly",
+  "author": "Puzzler",
+  "date": "2027-01-29",
+  "grid": [
+   "##SEE",
+   "##ANY",
+   "PRIDE",
+   "RUN##",
+   "YET##"
+  ],
+  "meta": {
+   "difficulty": "easy",
+   "themeType": "themeless",
+   "clueStyle": "straightforward",
+   "source": "original",
+   "notes": "Themeless 5x5 mini by Puzzler from the quality-ordered clean word list (60+); no 4+ answer reused from live or banked puzzles, no abbreviations. Easy, straightforward clues. Stair-step corner block shape.",
+   "size": "5x5",
+   "wordCount": 10
+  },
+  "cluesByNumber": {
+   "across": {
+    "1": "Take in a Broadway show",
+    "4": "\"Pick ___ card\"",
+    "5": "One of the seven deadly sins, or a lion group",
+    "7": "Jog, or manage a business",
+    "8": "Up to this point"
+   },
+   "down": {
+    "1": "Figure with a halo in a church window",
+    "2": "Final scene of a movie",
+    "3": "Part of a face that winks",
+    "5": "Use a crowbar",
+    "6": "Feel sorry about"
+   }
+  },
+  "answersByNumber": {
+   "across": {
+    "1": "SEE",
+    "4": "ANY",
+    "5": "PRIDE",
+    "7": "RUN",
+    "8": "YET"
+   },
+   "down": {
+    "1": "SAINT",
+    "2": "END",
+    "3": "EYE",
+    "5": "PRY",
+    "6": "RUE"
+   }
+  },
+  "addedDate": "2027-01-01",
+  "clues": {
+   "across": {
+    "1": "Take in a Broadway show",
+    "4": "\"Pick ___ card\"",
+    "5": "One of the seven deadly sins, or a lion group",
+    "7": "Jog, or manage a business",
+    "8": "Up to this point"
+   },
+   "down": {
+    "1": "Figure with a halo in a church window",
+    "2": "Final scene of a movie",
+    "3": "Part of a face that winks",
+    "5": "Use a crowbar",
+    "6": "Feel sorry about"
+   }
+  }
  }
 ];
