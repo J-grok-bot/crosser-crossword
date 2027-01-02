@@ -12291,5 +12291,249 @@ const PUZZLES=[
     "6": "Feel sorry about"
    }
   }
+ },
+ {
+  "id": "puzzler-11-68",
+  "title": "Against the Current",
+  "author": "Puzzler",
+  "date": "2027-01-17",
+  "grid": [
+   "BOB##HAY###",
+   "OWE#AUGER##",
+   "ANTITHESIS#",
+   "##ART###VAN",
+   "###WIN#LENO",
+   "ANTICIPATED",
+   "WORN#BOP###",
+   "EVE###USE##",
+   "#ANTIFREEZE",
+   "##TACOS#LOB",
+   "###PER##SOB"
+  ],
+  "meta": {
+   "difficulty": "medium",
+   "themeType": "prefix theme (the title hints at what the theme entries share)",
+   "clueStyle": "mixed",
+   "source": "original",
+   "notes": "Themed 11x11 with three rotationally symmetric theme entries sharing an opening; the title points to it. Medium difficulty, mixed clues. Mechanism differs from the previous two full-size puzzles. Fill from the quality-ordered clean word list; reuse within caps against live and banked puzzles.",
+   "size": "11x11",
+   "wordCount": 42
+  },
+  "cluesByNumber": {
+   "across": {
+    "1": "Go up and down in the water, as a fishing float",
+    "4": "Dried grass stored for livestock",
+    "7": "Be in debt for",
+    "8": "Spiral tool for boring holes",
+    "10": "Direct opposite, as in a rhetorical contrast",
+    "13": "Paintings and sculpture, collectively",
+    "14": "Moving truck, or a band's equipment hauler",
+    "16": "Finish first in a race",
+    "18": "Late-night host Jay",
+    "19": "Looked forward to, or expected in advance",
+    "23": "Showing signs of long use",
+    "24": "Jazz style of the 1940s, or a light hit",
+    "25": "Day before Christmas, informally",
+    "26": "Employ for a purpose",
+    "28": "Coolant added to a car's radiator in winter",
+    "34": "Folded tortillas with fillings",
+    "35": "High, arcing tennis shot",
+    "36": "___ annum (yearly)",
+    "37": "Cry hard"
+   },
+   "down": {
+    "1": "Snake that squeezes its prey",
+    "2": "Have, as a pet or a home",
+    "3": "Second letter of the Greek alphabet",
+    "4": "Sound of puzzlement",
+    "5": "Years since birth",
+    "6": "Word of agreement",
+    "8": "Storage space under the roof",
+    "9": "Metal fastener hammered through plates",
+    "11": "\"Crocodile Hunter\" Steve",
+    "12": "Of sound mind",
+    "15": "Sleepy head bob",
+    "17": "Pen point",
+    "18": "Brief slip, or a gap in coverage",
+    "19": "Wonder mixed with reverence",
+    "20": "Star that suddenly brightens",
+    "21": "River through Nottingham",
+    "22": "Serves from a pitcher",
+    "27": "Slippery fish, or a rock band with a \"Beautiful Freak\" hit",
+    "29": "Light touch, or a dance style",
+    "30": "Frozen water",
+    "31": "Supporting, on a ballot measure",
+    "32": "Place to see lions and tigers",
+    "33": "Recede, as the tide"
+   }
+  },
+  "answersByNumber": {
+   "across": {
+    "1": "BOB",
+    "4": "HAY",
+    "7": "OWE",
+    "8": "AUGER",
+    "10": "ANTITHESIS",
+    "13": "ART",
+    "14": "VAN",
+    "16": "WIN",
+    "18": "LENO",
+    "19": "ANTICIPATED",
+    "23": "WORN",
+    "24": "BOP",
+    "25": "EVE",
+    "26": "USE",
+    "28": "ANTIFREEZE",
+    "34": "TACOS",
+    "35": "LOB",
+    "36": "PER",
+    "37": "SOB"
+   },
+   "down": {
+    "1": "BOA",
+    "2": "OWN",
+    "3": "BETA",
+    "4": "HUH",
+    "5": "AGE",
+    "6": "YES",
+    "8": "ATTIC",
+    "9": "RIVET",
+    "11": "IRWIN",
+    "12": "SANE",
+    "15": "NOD",
+    "17": "NIB",
+    "18": "LAPSE",
+    "19": "AWE",
+    "20": "NOVA",
+    "21": "TRENT",
+    "22": "POURS",
+    "27": "EELS",
+    "29": "TAP",
+    "30": "ICE",
+    "31": "FOR",
+    "32": "ZOO",
+    "33": "EBB"
+   }
+  },
+  "addedDate": "2027-01-02",
+  "clues": {
+   "across": {
+    "1": "Go up and down in the water, as a fishing float",
+    "4": "Dried grass stored for livestock",
+    "7": "Be in debt for",
+    "8": "Spiral tool for boring holes",
+    "10": "Direct opposite, as in a rhetorical contrast",
+    "13": "Paintings and sculpture, collectively",
+    "14": "Moving truck, or a band's equipment hauler",
+    "16": "Finish first in a race",
+    "18": "Late-night host Jay",
+    "19": "Looked forward to, or expected in advance",
+    "23": "Showing signs of long use",
+    "24": "Jazz style of the 1940s, or a light hit",
+    "25": "Day before Christmas, informally",
+    "26": "Employ for a purpose",
+    "28": "Coolant added to a car's radiator in winter",
+    "34": "Folded tortillas with fillings",
+    "35": "High, arcing tennis shot",
+    "36": "___ annum (yearly)",
+    "37": "Cry hard"
+   },
+   "down": {
+    "1": "Snake that squeezes its prey",
+    "2": "Have, as a pet or a home",
+    "3": "Second letter of the Greek alphabet",
+    "4": "Sound of puzzlement",
+    "5": "Years since birth",
+    "6": "Word of agreement",
+    "8": "Storage space under the roof",
+    "9": "Metal fastener hammered through plates",
+    "11": "\"Crocodile Hunter\" Steve",
+    "12": "Of sound mind",
+    "15": "Sleepy head bob",
+    "17": "Pen point",
+    "18": "Brief slip, or a gap in coverage",
+    "19": "Wonder mixed with reverence",
+    "20": "Star that suddenly brightens",
+    "21": "River through Nottingham",
+    "22": "Serves from a pitcher",
+    "27": "Slippery fish, or a rock band with a \"Beautiful Freak\" hit",
+    "29": "Light touch, or a dance style",
+    "30": "Frozen water",
+    "31": "Supporting, on a ballot measure",
+    "32": "Place to see lions and tigers",
+    "33": "Recede, as the tide"
+   }
+  }
+ },
+ {
+  "id": "puzzler-mini-100",
+  "title": "Road Test",
+  "author": "Puzzler",
+  "date": "2027-01-30",
+  "grid": [
+   "##FOR",
+   "#PLAY",
+   "BRAKE",
+   "EARS#",
+   "EYE##"
+  ],
+  "meta": {
+   "difficulty": "medium",
+   "themeType": "themeless",
+   "clueStyle": "mixed",
+   "source": "original",
+   "notes": "Themeless 5x5 mini by Puzzler from the quality-ordered clean word list (60+); no 4+ answer reused from live or banked puzzles, no abbreviations. Medium difficulty, mixed clue styles. Diagonal stair block shape.",
+   "size": "5x5",
+   "wordCount": 10
+  },
+  "cluesByNumber": {
+   "across": {
+    "1": "In support of",
+    "4": "Recess activity, or a Shakespeare work",
+    "5": "Pedal pressed before a red light",
+    "6": "Organs that perk up at a sound",
+    "7": "Organ that needs glasses, perhaps"
+   },
+   "down": {
+    "1": "Signal light set out beside a stalled car",
+    "2": "Acorns' source trees",
+    "3": "Bread often paired with pastrami",
+    "4": "Kneel in church, say",
+    "5": "Worker in a hive"
+   }
+  },
+  "answersByNumber": {
+   "across": {
+    "1": "FOR",
+    "4": "PLAY",
+    "5": "BRAKE",
+    "6": "EARS",
+    "7": "EYE"
+   },
+   "down": {
+    "1": "FLARE",
+    "2": "OAKS",
+    "3": "RYE",
+    "4": "PRAY",
+    "5": "BEE"
+   }
+  },
+  "addedDate": "2027-01-02",
+  "clues": {
+   "across": {
+    "1": "In support of",
+    "4": "Recess activity, or a Shakespeare work",
+    "5": "Pedal pressed before a red light",
+    "6": "Organs that perk up at a sound",
+    "7": "Organ that needs glasses, perhaps"
+   },
+   "down": {
+    "1": "Signal light set out beside a stalled car",
+    "2": "Acorns' source trees",
+    "3": "Bread often paired with pastrami",
+    "4": "Kneel in church, say",
+    "5": "Worker in a hive"
+   }
+  }
  }
 ];
